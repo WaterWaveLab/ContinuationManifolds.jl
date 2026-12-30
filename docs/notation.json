@@ -1,0 +1,26 @@
+{
+  "manifolds": [
+    ["u", "Augmented state-parameter vector in scaled coordinates", "1"],
+    ["k", "Intrinsic dimension of the solution manifold", "1"],
+    ["Q_i", "Orthonormal tangent frame at chart centre", "1"],
+    ["W", "Positive-definite continuation metric weight matrix", "1"],
+    ["R_i", "Working chart radius in the scaled metric", "1"],
+    ["H_i", "Tested chart radius before acceptance", "1"],
+    ["κ", "Norm of the second fundamental form at a chart centre", "1"],
+    ["θ", "Principal angle between adjacent tangent planes", "rad"],
+    ["α", "Chord inclination angle or torus rotation angle", "rad"],
+    ["H", "Elapsed physical flight time along an orbit segment", "s"],
+    ["L", "Arclength in scaled state space along an orbit segment", "1"],
+    ["ρ", "Intrinsic geodesic radius (Sec. 4) or torus rotation in turns (Sec. 6)", "1"],
+    ["P_0", "Least physical period of a periodic orbit", "s"],
+    ["q", "Covering multiplicity (1 orientable, 2 double cover)", "1"],
+    ["Φ", "Smooth residual map (Sec. 2–3) or variational transition matrix (Sec. 4–5)", "1"],
+    ["M", "Monodromy matrix over one period", "1"],
+    ["Q_F", "Periodic Floquet normal-form frame", "1"],
+    ["R_F", "Constant Floquet logarithm matrix satisfying exp(q P_0 R_F) = M^q", "1/s"],
+    ["σ", "Local fibre coordinate along an invariant manifold chart", "1"],
+    ["K", "Torus embedding map on the two-torus or circle", "1"],
+    ["F_ρ", "Discrete odd-grid Fourier translation matrix", "1"],
+    ["χ", "Euler characteristic of a triangulated surface", "1"]
+  ]
+}

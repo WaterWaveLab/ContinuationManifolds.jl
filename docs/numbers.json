@@ -1,0 +1,14 @@
+{
+  "atlasPrecision": {
+    "header": ["Precision", "Residual", "Lift error", "Procrustes orth.", "Cut-cube vol. err."],
+    "digits": [0, 0, 0, 0, 0],
+    "rows": [
+      ["Float32", "2.384e-07", "1.192e-07", "5.930e-09", "0"],
+      ["Float64", "1.110e-16", "1.110e-16", "1.110e-16", "0"],
+      ["Double64", "6.933e-33", "3.467e-33", "1.001e-32", "0"],
+      ["BigFloat", "1.727e-77", "0", "1.727e-77", "0"]
+    ]
+  },
+  "crapperInvariant": {"value": 5.799863360473464, "digits": 7},
+  "heteroclinicFlight": {"value": 2.1972245773372694, "digits": 10}
+}

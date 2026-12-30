@@ -1,0 +1,1070 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 431.777421 217.666953" role="img" aria-label="Left: clipped polygonal chart atlas covering the Whitney folded cubic sheet through its fold curve and cusp. Right: meridian rings and outer seam of an unsheared quasi-periodic two-torus mesh." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="hero_manifolds-figure_1">
+  <g id="hero_manifolds-patch_1">
+   <path d="M 0 217.666953  L 431.777421 217.666953  L 431.777421 -0  L 0 -0  L 0 217.666953  z " fill="none" />
+  </g>
+  <g id="hero_manifolds-axes_1">
+   <g id="hero_manifolds-patch_2">
+    <path d="M 32.16 186.210703  L 208.099296 186.210703  L 208.099296 39.670703  L 32.16 39.670703  L 32.16 186.210703  z " fill="none" />
+   </g>
+   <g id="hero_manifolds-matplotlib.axis_1">
+    <g id="hero_manifolds-xtick_1">
+     <g id="hero_manifolds-line2d_1">
+      <defs>
+       <path id="hero_manifolds-m5f0a94ad88" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#hero_manifolds-m5f0a94ad88" x="53.105154" y="186.210703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_manifolds-text_1">
+      <g transform="translate(49.025154 198.294453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="hero_manifolds-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="hero_manifolds-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#hero_manifolds-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#hero_manifolds-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_manifolds-xtick_2">
+     <g id="hero_manifolds-line2d_2">
+      <g>
+       <use xlink:href="#hero_manifolds-m5f0a94ad88" x="136.885771" y="186.210703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_manifolds-text_2">
+      <g transform="translate(135.005771 198.294453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="hero_manifolds-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#hero_manifolds-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_manifolds-text_3">
+     <g transform="translate(99.924648 210.466953) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_manifolds-LinLibertineO-43" d="M 2285 -64  C 2906 -64 3475 230 3910 800  C 3878 858 3834 896 3763 896  C 3309 397 2874 198 2278 198  C 1414 198 819 1171 819 2106  C 819 2656 960 3117 1197 3405  C 1517 3795 1888 3974 2221 3974  C 3104 3974 3456 3450 3622 2899  C 3699 2874 3757 2893 3834 2931  C 3802 3264 3757 3571 3693 3923  C 3366 3955 3078 4211 2291 4211  C 1747 4211 1293 4013 915 3667  C 486 3277 237 2650 237 1984  C 237 870 909 -64 2285 -64  z " transform="scale(0.015625)" />
+       <path id="hero_manifolds-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="hero_manifolds-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="hero_manifolds-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="hero_manifolds-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="hero_manifolds-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="hero_manifolds-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="hero_manifolds-LinLibertineOI-70" d="M 1702 2586  C 1722 2694 1786 2893 1786 2970  C 1786 3078 1722 3142 1517 3142  C 1274 3142 1274 2861 1222 2618  L 1139 2240  C 819 2010 582 1818 403 1594  C 422 1498 486 1459 602 1459  C 742 1645 883 1760 1062 1907  L 403 -1030  C 365 -1210 269 -1286 64 -1318  L -58 -1338  C -90 -1344 -122 -1350 -122 -1389  L -122 -1510  L -109 -1523  C -109 -1523 326 -1491 557 -1491  C 806 -1491 1242 -1504 1242 -1504  L 1254 -1491  L 1254 -1363  C 1254 -1331 1242 -1318 1216 -1312  L 1094 -1293  C 998 -1280 832 -1248 883 -1030  L 1165 147  C 1261 45 1440 -64 1632 -64  C 2086 -64 2458 186 2739 531  C 3085 954 3258 1389 3258 1850  C 3258 2387 3078 2810 2438 2810  C 2112 2810 1875 2688 1702 2586  z M 2733 1747  C 2733 1434 2605 992 2362 614  C 2189 352 1939 160 1696 160  C 1530 160 1357 243 1222 429  L 1645 2298  C 1805 2400 1990 2515 2234 2515  C 2669 2515 2733 2061 2733 1747  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_manifolds-LinLibertineO-43" transform="translate(0 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6f" transform="translate(64.599991 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6e" transform="translate(114.999985 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-74" transform="translate(169.199982 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-72" transform="translate(200.799973 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6f" transform="translate(237.999969 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6c" transform="translate(288.399963 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(314.799957 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(339.799942 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineOI-70" transform="translate(364.799927 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-31" transform="translate(413.699921 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="hero_manifolds-matplotlib.axis_2">
+    <g id="hero_manifolds-ytick_1">
+     <g id="hero_manifolds-line2d_3">
+      <defs>
+       <path id="hero_manifolds-m12623cf761" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#hero_manifolds-m12623cf761" x="32.16" y="176.653747" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_manifolds-text_4">
+      <g transform="translate(17.5 179.445622) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_manifolds-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#hero_manifolds-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_manifolds-ytick_2">
+     <g id="hero_manifolds-line2d_4">
+      <g>
+       <use xlink:href="#hero_manifolds-m12623cf761" x="32.16" y="112.940703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_manifolds-text_5">
+      <g transform="translate(21.9 115.732578) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_manifolds-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_manifolds-ytick_3">
+     <g id="hero_manifolds-line2d_5">
+      <g>
+       <use xlink:href="#hero_manifolds-m12623cf761" x="32.16" y="49.22766" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_manifolds-text_6">
+      <g transform="translate(21.9 52.019535) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_manifolds-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_manifolds-text_7">
+     <g transform="translate(11.34 133.145703) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_manifolds-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_manifolds-LinLibertineO-43" transform="translate(0 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6f" transform="translate(64.599991 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6e" transform="translate(114.999985 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-74" transform="translate(169.199982 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-72" transform="translate(200.799973 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6f" transform="translate(237.999969 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6c" transform="translate(288.399963 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(314.799957 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(339.799942 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineOI-70" transform="translate(364.799927 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-32" transform="translate(413.699921 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="hero_manifolds-patch_3">
+    <path d="M 136.885771 112.940703  L 123.852566 112.940703  L 136.885771 112.940703  L 149.918977 112.940703  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_4">
+    <path d="M 124.170244 110.881658  L 136.821444 113.162912  L 123.697143 112.446125  L 123.510346 112.424265  L 111.413085 110.190914  L 111.573712 110.008374  L 121.011261 110.52436  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_5">
+    <path d="M 111.380916 115.653935  L 123.534328 113.454335  L 123.697143 113.435281  L 136.821444 112.718494  L 124.170244 114.999748  L 121.011261 115.357047  L 111.573712 115.873032  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_6">
+    <path d="M 160.821787 113.772927  L 160.502746 113.68737  L 150.353081 112.533951  L 136.871784 113.248934  L 136.870032 113.257503  L 148.796875 116.774265  L 149.836901 116.895011  L 161.663029 116.268986  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_7">
+    <path d="M 150.353081 113.347455  L 160.502746 112.194036  L 160.821787 112.108479  L 161.663029 109.61242  L 149.836901 108.986395  L 148.796875 109.107142  L 136.870032 112.623903  L 136.871784 112.632472  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_8">
+    <path d="M 99.631201 106.02564  L 108.666187 107.996269  L 120.964523 111.083761  L 111.940807 109.115961  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_9">
+    <path d="M 108.666187 117.885137  L 99.631201 119.855766  L 111.940807 116.765445  L 120.964523 114.797646  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_10">
+    <path d="M 177.760701 123.362573  L 161.929629 115.825218  L 149.593845 117.816958  L 161.090302 124.979275  L 163.495482 125.473016  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_11">
+    <path d="M 163.495482 100.40839  L 161.090302 100.902132  L 149.593845 108.064449  L 161.929629 110.056189  L 177.760701 102.518833  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_12">
+    <path d="M 97.124522 105.940465  L 107.835944 109.588862  L 108.290638 109.00957  L 100.522686 105.257275  L 94.568286 103.203975  L 90.073556 102.167992  L 89.810024 102.409859  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_13">
+    <path d="M 111.357015 110.406004  L 94.20431 111.884433  L 93.815391 111.84178  L 87.59298 109.549258  L 92.938669 103.854102  L 99.988523 104.756748  L 111.649976 109.599893  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_14">
+    <path d="M 124.674159 111.028264  L 121.518403 109.890522  L 108.182925 109.179518  L 107.15809 110.719106  L 112.573842 115.176668  L 133.273149 118.062895  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_15">
+    <path d="M 111.297959 115.312904  L 111.649976 116.281513  L 99.988523 121.124659  L 98.663581 121.294301  L 85.981889 119.380837  L 93.447899 114.079929  L 94.19484 113.998012  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_16">
+    <path d="M 91.426977 122.691066  L 98.744062 121.237468  L 100.522686 120.624132  L 108.290638 116.871836  L 107.835944 116.292544  L 97.124522 119.940941  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_17">
+    <path d="M 133.273149 107.818511  L 112.573842 110.704738  L 107.15809 115.1623  L 108.182925 116.701888  L 121.518403 115.990885  L 124.674159 114.853142  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_18">
+    <path d="M 147.482533 127.964387  L 160.860117 125.796713  L 150.181136 117.087184  L 149.018662 116.762027  L 135.250174 119.345029  L 140.882914 126.161076  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_19">
+    <path d="M 149.018662 109.119379  L 150.181136 108.794222  L 160.860117 100.084694  L 147.482533 97.917019  L 140.882914 99.720331  L 135.250174 106.536377  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_20">
+    <path d="M 88.796347 105.373108  L 97.249293 106.599159  L 90.681133 101.203937  L 82.223508 99.977208  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_21">
+    <path d="M 82.223508 125.904199  L 87.302165 125.167569  L 92.454967 123.220406  L 97.249293 119.282248  L 88.796347 120.508298  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_22">
+    <path d="M 156.686241 139.238362  L 169.769509 136.11554  L 163.400321 126.058127  L 161.07394 125.375555  L 146.874232 128.75332  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_23">
+    <path d="M 146.874232 97.128086  L 161.07394 100.505851  L 163.400321 99.82328  L 169.769509 89.765867  L 156.686241 86.643045  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_24">
+    <path d="M 84.177995 111.74888  L 88.649766 105.673718  L 83.399202 99.017408  L 73.540585 94.081843  L 67.331332 94.013625  L 66.025044 95.808655  L 75.036021 107.231162  L 84.130765 111.743323  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_25">
+    <path d="M 82.892229 99.845761  L 89.674031 102.674715  L 89.678474 102.93983  L 82.311303 100.583861  L 71.323668 96.002585  L 71.325481 96.00212  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_26">
+    <path d="M 111.654383 117.154237  L 111.871529 116.356559  L 107.960715 110.149325  L 98.044536 105.502265  L 88.885865 105.414773  L 83.492687 112.530043  L 92.775515 116.998648  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_27">
+    <path d="M 80.05065 126.240121  L 87.405317 124.153061  L 82.892229 126.035645  L 71.325481 129.879286  L 71.323668 129.878821  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_28">
+    <path d="M 83.399202 126.863998  L 88.649766 120.207688  L 84.177995 114.132527  L 84.130765 114.138084  L 75.036021 118.650244  L 66.025044 130.072751  L 67.331332 131.867782  L 73.540585 131.799563  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_29">
+    <path d="M 111.871529 109.524847  L 111.654383 108.72717  L 92.775515 108.882758  L 83.492687 113.351363  L 88.885865 120.466634  L 98.044536 120.379141  L 107.960715 115.732081  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_30">
+    <path d="M 131.932654 131.210602  L 141.798463 143.288614  L 153.709696 147.080952  L 153.711721 147.080435  L 156.392946 139.629458  L 147.27014 128.458478  L 140.931878 126.429088  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_31">
+    <path d="M 169.925356 135.913268  L 156.394821 139.643443  L 153.544426 147.286783  L 166.163317 151.120792  L 178.77608 147.766921  L 178.77608 139.176728  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_32">
+    <path d="M 140.931878 99.452318  L 147.27014 97.422928  L 156.392946 86.251948  L 153.711721 78.800971  L 153.709696 78.800455  L 141.798463 82.592793  L 131.932654 94.670805  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_33">
+    <path d="M 178.77608 78.114485  L 166.163317 74.760614  L 153.544426 78.594623  L 156.394821 86.237963  L 169.925356 89.968139  L 178.77608 86.704678  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_34">
+    <path d="M 59.380756 108.318244  L 74.399215 108.33295  L 67.093831 94.764128  L 52.080966 94.749428  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_35">
+    <path d="M 69.413254 101.754148  L 59.782166 95.275528  L 60.895488 94.466943  L 72.331772 94.003441  L 82.36788 100.741315  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_36">
+    <path d="M 112.335994 116.497032  L 91.973594 117.680209  L 97.822309 129.549961  L 105.832644 133.628191  L 115.565229 132.145664  L 118.277071 129.628052  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_37">
+    <path d="M 80.083601 126.673672  L 72.331772 131.877965  L 60.895488 131.414463  L 59.782166 130.605878  L 71.627556 122.637747  L 75.994461 122.219264  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_38">
+    <path d="M 59.380756 117.563162  L 52.080966 131.131978  L 67.093831 131.117278  L 74.399215 117.548457  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_39">
+    <path d="M 91.973594 108.201197  L 112.335994 109.384374  L 118.277071 96.253354  L 115.565229 93.735743  L 105.832644 92.253215  L 97.822309 96.331446  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_40">
+    <path d="M 126.732708 147.627576  L 141.577526 143.616021  L 132.274926 130.962398  L 118.359501 129.545253  L 115.438897 132.265884  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_41">
+    <path d="M 115.438897 93.615522  L 118.359501 96.336153  L 132.274926 94.919008  L 141.577526 82.265385  L 126.732708 78.253831  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_42">
+    <path d="M 54.44524 114.167162  L 58.840353 108.811549  L 52.830317 94.346256  L 48.780946 92.041911  L 42.661705 91.368824  L 38.023959 97.038517  L 43.122449 109.31852  L 51.521562 114.075697  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_43">
+    <path d="M 58.358323 89.061233  L 51.546458 86.202585  L 46.145876 88.143173  L 48.680357 91.635165  L 53.363014 94.012882  L 65.931312 95.889559  L 66.917353 94.431358  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_44">
+    <path d="M 70.266899 126.139577  L 72.589157 126.160812  L 83.43347 112.951971  L 83.43313 112.951338  L 74.576337 108.042118  L 58.830484 108.825824  L 54.285621 114.304579  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_45">
+    <path d="M 53.886086 88.617338  L 67.118552 92.662594  L 71.356552 95.494334  L 61.210746 93.938876  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_46">
+    <path d="M 59.97656 94.475548  L 69.136854 102.346334  L 68.755078 103.372096  L 53.985271 106.584986  L 44.164841 98.12343  L 45.177021 95.891969  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_47">
+    <path d="M 81.513537 131.111255  L 97.536935 129.904906  L 92.321817 117.501201  L 83.564088 112.85159  L 72.424485 126.303503  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_48">
+    <path d="M 61.310805 116.916543  L 71.172193 121.78625  L 59.97656 131.405858  L 45.177021 129.989437  L 44.164841 127.757976  L 57.024622 116.67763  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_49">
+    <path d="M 61.210746 131.94253  L 71.356552 130.387072  L 67.118552 133.218813  L 53.886086 137.264068  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_50">
+    <path d="M 66.917353 131.450048  L 65.931312 129.991847  L 53.363014 131.868524  L 48.680357 134.246241  L 46.145876 137.738233  L 51.546458 139.678822  L 58.358323 136.820173  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_51">
+    <path d="M 58.840353 117.069857  L 54.44524 111.714245  L 51.521562 111.805709  L 43.122449 116.562886  L 38.023959 128.842889  L 42.661705 134.512582  L 48.780946 133.839495  L 52.830317 131.53515  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_52">
+    <path d="M 83.43347 112.929435  L 72.589157 99.720594  L 70.266899 99.74183  L 54.285621 111.576827  L 58.830484 117.055582  L 74.576337 117.839288  L 83.43313 112.930068  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_53">
+    <path d="M 72.424485 99.577903  L 83.564088 113.029816  L 92.321817 108.380205  L 97.536935 95.9765  L 81.513537 94.770151  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_54">
+    <path d="M 126.530812 147.818371  L 115.760617 131.998359  L 105.478565 133.983318  L 102.578012 142.633383  L 108.860941 150.958679  L 123.419406 155.282287  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_55">
+    <path d="M 150.105027 155.548659  L 153.533008 147.345098  L 141.708472 143.472427  L 126.531078 147.821242  L 123.403593 155.304046  L 124.152888 156.382574  L 134.90571 159.905048  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_56">
+    <path d="M 102.578012 83.248023  L 105.478565 91.898088  L 115.760617 93.883047  L 126.530812 78.063035  L 123.419406 70.59912  L 108.860941 74.922727  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_57">
+    <path d="M 150.105027 70.332747  L 134.90571 65.976358  L 124.152888 69.498832  L 123.403593 70.57736  L 126.531078 78.060164  L 141.708472 82.408979  L 153.533008 78.536308  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_58">
+    <path d="M 42.801286 109.658913  L 38.333151 96.811848  L 22.161495 97.745586  L 21.768572 98.207245  L 27.187126 110.560462  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_59">
+    <path d="M 29.066979 102.555039  L 44.195925 97.871237  L 53.851547 107.105917  L 51.314752 113.243533  L 38.161384 112.747006  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_60">
+    <path d="M 68.79502 103.012602  L 79.400888 110.091404  L 61.364513 116.416468  L 57.149789 115.651478  L 51.462212 112.334209  L 53.874335 107.103294  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_61">
+    <path d="M 86.072589 144.23369  L 102.563826 142.644922  L 105.521752 133.956241  L 97.667265 129.768561  L 81.227449 131.318873  L 85.980568 144.184613  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_62">
+    <path d="M 27.282678 118.661773  L 38.226263 113.131951  L 51.215397 112.641624  L 56.771189 115.98313  L 44.195925 128.01017  L 28.986449 123.301436  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_63">
+    <path d="M 27.187126 115.320945  L 21.768572 127.674162  L 22.161495 128.13582  L 38.333151 129.069558  L 42.801286 116.222493  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_64">
+    <path d="M 97.667265 96.112845  L 105.521752 91.925165  L 102.563826 83.236485  L 86.072589 81.647716  L 85.980568 81.696793  L 81.227449 94.562533  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_65">
+    <path d="M 142.898784 172.304875  L 158.375536 167.715523  L 150.225747 155.445253  L 134.748676 160.034123  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_66">
+    <path d="M 142.898784 53.576531  L 134.748676 65.847284  L 150.225747 70.436154  L 158.375536 58.165883  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_67">
+    <path d="M 22.572281 97.426892  L 38.029604 97.029197  L 42.53837 91.46144  L 39.521124 86.169136  L 36.539985 84.447838  L 17.312806 84.937202  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_68">
+    <path d="M 32.001834 126.125985  L 41.909734 125.600427  L 51.255323 114.342302  L 42.932919 109.538776  L 26.971042 110.716421  L 21.67404 117.349988  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_69">
+    <path d="M 45.253398 95.575637  L 44.147915 98.148698  L 29.147432 102.237175  L 25.984194 101.502424  L 20.497464 92.405224  L 36.660413 88.001947  L 37.05172 88.083495  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_70">
+    <path d="M 68.486823 145.617432  L 69.192909 145.999045  L 85.838405 144.318008  L 81.380439 131.237227  L 72.401926 126.377481  L 69.977729 126.435176  L 65.037322 131.946654  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_71">
+    <path d="M 44.147915 127.732708  L 45.253398 130.305769  L 37.05172 137.797911  L 36.660413 137.879459  L 18.541134 132.943219  L 29.070921 123.623378  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_72">
+    <path d="M 38.029604 128.852209  L 22.572281 128.454514  L 17.312806 140.944204  L 36.539985 141.433568  L 39.521124 139.71227  L 42.53837 134.419967  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_73">
+    <path d="M 26.971042 115.164985  L 42.932919 116.34263  L 51.255323 111.539104  L 41.909734 100.280979  L 32.001834 99.755421  L 21.67404 108.531419  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_74">
+    <path d="M 72.401926 99.503926  L 81.380439 94.64418  L 85.838405 81.563398  L 69.192909 79.882361  L 68.486823 80.263974  L 65.037322 93.934752  L 69.977729 99.44623  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_75">
+    <path d="M 119.589226 165.1841  L 127.194677 177.072677  L 138.978411 180.945778  L 142.799865 172.387816  L 134.854461 159.96781  L 124.127729 156.440867  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_76">
+    <path d="M 150.811268 184.779648  L 164.669132 180.580132  L 161.259328 168.552855  L 158.451983 167.64632  L 142.800003 172.389241  L 138.96909 180.955298  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_77">
+    <path d="M 161.309498 168.495257  L 174.506579 164.970945  L 166.083854 151.248015  L 153.603161 147.288781  L 153.587235 147.293475  L 150.106214 155.551878  L 158.483955 167.59357  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_78">
+    <path d="M 119.589226 60.697306  L 124.127729 69.44054  L 134.854461 65.913596  L 142.799865 53.493591  L 138.978411 44.935628  L 127.194677 48.808729  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_79">
+    <path d="M 166.083854 74.633391  L 174.506579 60.910462  L 161.309498 57.38615  L 158.483955 58.287837  L 150.106214 70.329529  L 153.587235 78.587932  L 153.603161 78.592625  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_80">
+    <path d="M 164.669132 45.301274  L 150.811268 41.101758  L 138.96909 44.926108  L 142.800003 53.492165  L 158.451983 58.235086  L 161.259328 57.328551  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_81">
+    <path d="M 11.862412 80.478271  L 18.427184 84.235296  L 35.838189 85.216961  L 29.110011 74.171121  L 20.469622 70.608276  L 11.214846 69.837706  L 11.214846 77.704856  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_82">
+    <path d="M 15.963724 76.613749  L 27.220777 78.978815  L 36.532686 88.488754  L 20.692724 92.038505  L 11.214846 89.061476  L 11.214846 77.004739  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_83">
+    <path d="M 90.178245 157.508129  L 86.003942 144.297197  L 85.920699 144.252177  L 69.059368 146.085391  L 73.315598 159.341917  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_84">
+    <path d="M 18.765002 133.410897  L 36.532686 137.392652  L 27.220777 146.902591  L 15.963724 149.267657  L 11.214846 148.876667  L 11.214846 135.171395  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_85">
+    <path d="M 29.110011 151.710286  L 35.838189 140.664446  L 18.427184 141.646111  L 11.862412 145.403135  L 11.214846 148.17655  L 11.214846 156.043701  L 20.469622 155.27313  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_86">
+    <path d="M 85.920699 81.629229  L 86.003942 81.584209  L 90.178245 68.373277  L 73.315598 66.539489  L 69.059368 79.796015  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_87">
+    <path d="M 110.89631 182.074035  L 127.117949 177.141298  L 119.660956 165.132205  L 100.634916 169.35707  L 104.941529 179.252409  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_88">
+    <path d="M 158.627501 197.320889  L 178.77608 191.123552  L 178.77608 186.656726  L 164.717338 180.540497  L 150.729235 184.842844  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_89">
+    <path d="M 119.660956 60.749202  L 127.117949 48.740108  L 110.89631 43.807372  L 104.941529 46.628997  L 100.634916 56.524336  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_90">
+    <path d="M 150.729235 41.038562  L 164.717338 45.340909  L 178.77608 39.224681  L 178.77608 34.757854  L 158.627501 28.560517  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_91">
+    <path d="M 39.889637 85.674629  L 41.862401 85.828494  L 39.204349 81.507968  L 33.713571 78.162792  L 27.39968 76.164968  L 36.0475 83.660173  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_92">
+    <path d="M 49.296618 85.782948  L 37.521928 87.862043  L 36.825924 87.633792  L 26.887634 79.847244  L 33.447852 78.267875  L 39.75592 80.14269  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_93">
+    <path d="M 90.241377 157.461548  L 73.231612 159.399337  L 70.571179 162.546857  L 82.375477 172.941773  L 98.79233 168.195312  L 95.379956 160.255725  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_94">
+    <path d="M 37.521928 138.019363  L 49.296618 140.098459  L 39.75592 145.738716  L 33.447852 147.613531  L 26.887634 146.034163  L 36.825924 138.247614  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_95">
+    <path d="M 41.862401 140.052912  L 39.889637 140.206777  L 36.0475 142.221233  L 27.39968 149.716438  L 33.713571 147.718614  L 39.204349 144.373438  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_96">
+    <path d="M 73.231612 66.48207  L 90.241377 68.419859  L 95.379956 65.625681  L 98.79233 57.686094  L 82.375477 52.939633  L 70.571179 63.33455  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_97">
+    <path d="M 114.715866 191.188388  L 125.025112 194.837197  L 133.909881 191.851124  L 138.963785 180.968815  L 127.173062 177.100479  L 110.820883 182.125163  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_98">
+    <path d="M 157.596524 199.467232  L 158.569164 197.365894  L 150.791095 184.803618  L 138.95902 180.973107  L 133.910971 191.850642  L 143.54314 200.723813  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_99">
+    <path d="M 158.569261 197.366745  L 157.594665 199.469821  L 163.494833 209.457343  L 178.77608 206.716928  L 178.77608 191.084647  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_100">
+    <path d="M 110.820883 43.756243  L 127.173062 48.780927  L 138.963785 44.912591  L 133.909881 34.030282  L 125.025112 31.04421  L 114.715866 34.693018  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_101">
+    <path d="M 138.95902 44.9083  L 150.791095 41.077788  L 158.569164 28.515513  L 157.596524 26.414174  L 143.54314 25.157594  L 133.910971 34.030764  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_102">
+    <path d="M 163.494833 16.424064  L 157.594665 26.411585  L 158.569261 28.514661  L 178.77608 34.79676  L 178.77608 19.164478  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_103">
+    <path d="M 11.214846 67.251853  L 11.214846 69.225104  L 19.06595 72.226798  L 15.733397 69.805419  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_104">
+    <path d="M 14.774095 69.916827  L 18.489907 71.337865  L 25.502546 75.131365  L 19.473753 72.826042  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_105">
+    <path d="M 33.307353 78.658519  L 27.175633 79.58258  L 16.802551 75.941106  L 19.374711 72.831932  L 27.798646 74.268315  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_106">
+    <path d="M 11.214846 156.656302  L 11.214846 158.629554  L 15.733397 156.075987  L 19.06595 153.654608  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_107">
+    <path d="M 18.489907 154.543541  L 14.774095 155.96458  L 19.473753 153.055364  L 25.502546 150.750041  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_108">
+    <path d="M 16.802551 149.940301  L 27.175633 146.298826  L 33.307353 147.222888  L 27.798646 151.613092  L 19.374711 153.049475  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_109">
+    <path d="M 54.393234 147.165626  L 68.375286 145.710142  L 65.156441 131.865667  L 51.049821 133.356849  L 48.388907 141.954441  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_110">
+    <path d="M 51.140616 133.295055  L 65.033876 131.947578  L 69.924266 126.470763  L 54.36718 114.298712  L 51.283845 114.322769  L 41.893746 125.611897  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_111">
+    <path d="M 65.156441 94.01574  L 68.375286 80.171264  L 54.393234 78.715781  L 48.388907 83.926965  L 51.049821 92.524557  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_112">
+    <path d="M 65.033876 93.933828  L 51.140616 92.586351  L 41.893746 100.26951  L 51.283845 111.558637  L 54.36718 111.582694  L 69.924266 99.410643  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_113">
+    <path d="M 38.086782 113.079594  L 27.20245 118.45847  L 11.214846 115.04217  L 11.214846 106.815188  L 25.895052 101.786945  L 29.068986 102.363529  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_114">
+    <path d="M 119.589783 165.182657  L 124.124382 156.439916  L 123.411724 155.319613  L 108.808275 151.03447  L 95.334149 160.272418  L 98.892872 168.101094  L 100.768319 169.265698  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_115">
+    <path d="M 124.124382 69.44149  L 119.589783 60.698749  L 100.768319 56.615709  L 98.892872 57.780313  L 95.334149 65.608988  L 108.808275 74.846937  L 123.411724 70.561793  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_116">
+    <path d="M 92.993931 112.529186  L 85.989054 120.044405  L 75.570549 122.084211  L 71.373156 121.705568  L 61.484764 116.768778  L 79.547213 109.982559  L 86.943684 110.120071  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_117">
+    <path d="M 178.77608 206.703232  L 163.44562 209.495059  L 163.360591 209.705517  L 171.618456 223.142642  L 178.77608 225.425712  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_118">
+    <path d="M 157.222709 227.68696  L 171.581613 223.171881  L 163.404447 209.674671  L 149.998397 215.293637  L 152.033811 225.474665  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_119">
+    <path d="M 160.845069 241.160507  L 178.77608 236.34519  L 178.77608 225.4391  L 171.612109 223.150637  L 157.194415 227.705865  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_120">
+    <path d="M 178.77608 251.372697  L 178.77608 236.334905  L 160.810458 241.183576  L 159.17263 243.46506  L 169.538093 252.601588  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_121">
+    <path d="M 163.360591 16.17589  L 163.44562 16.386347  L 178.77608 19.178174  L 178.77608 0.455694  L 171.618456 2.738764  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_122">
+    <path d="M 163.404447 16.206735  L 171.581613 2.709525  L 157.222709 -1.805554  L 152.033811 0.406741  L 149.998397 10.58777  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_123">
+    <path d="M 178.77608 -10.463784  L 160.845069 -15.279101  L 157.194415 -1.824459  L 171.612109 2.73077  L 178.77608 0.442307  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_124">
+    <path d="M 169.538093 -26.720181  L 159.17263 -17.583654  L 160.810458 -15.30217  L 178.77608 -10.453498  L 178.77608 -25.491291  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_125">
+    <path d="M 178.016595 122.171271  L 178.77608 122.213665  L 178.77608 113.160558  L 161.635698 111.757886  L 161.200337 111.85606  L 161.620277 116.652443  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_126">
+    <path d="M 161.635698 114.12352  L 178.77608 112.720848  L 178.77608 103.667741  L 178.016595 103.710135  L 161.620277 109.228963  L 161.200337 114.025346  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_127">
+    <path d="M 132.500186 130.608844  L 140.621779 126.831259  L 135.789562 118.965082  L 133.42101 117.735228  L 111.919859 116.384066  L 111.672869 117.199305  L 118.899561 128.763114  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_128">
+    <path d="M 132.500186 95.272562  L 118.899561 97.118292  L 111.672869 108.682101  L 111.919859 109.497341  L 133.42101 108.146178  L 135.789562 106.916324  L 140.621779 99.050147  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_129">
+    <path d="M 104.890242 179.296574  L 100.72421 169.313694  L 98.868499 168.143238  L 82.052755 173.050838  L 95.235625 184.933124  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_130">
+    <path d="M 95.235625 40.948283  L 82.052755 52.830568  L 98.868499 57.738169  L 100.72421 56.567712  L 104.890242 46.584832  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_131">
+    <path d="M 143.517144 200.743235  L 133.952832 191.822311  L 124.993847 194.85825  L 123.987212 210.664659  L 127.232955 213.451161  L 138.75859 210.882165  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_132">
+    <path d="M 138.75859 14.999241  L 127.232955 12.430245  L 123.987212 15.216748  L 124.993847 31.023157  L 133.952832 34.059095  L 143.517144 25.138171  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_133">
+    <path d="M 152.010561 225.491382  L 150.019539 215.280667  L 138.760538 210.881659  L 126.441212 213.663123  L 142.808148 228.267691  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_134">
+    <path d="M 150.019539 10.600739  L 152.010561 0.390024  L 142.808148 -2.386285  L 126.441212 12.218284  L 138.760538 14.999747  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_135">
+    <path d="M 178.77608 186.564178  L 178.77608 165.955665  L 174.594775 164.880549  L 161.186176 168.606358  L 164.716632 180.534401  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_136">
+    <path d="M 178.77608 59.925741  L 178.77608 39.317229  L 164.716632 45.347006  L 161.186176 57.275048  L 174.594775 61.000857  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_137">
+    <path d="M 11.214846 134.315631  L 11.214846 115.51356  L 27.207784 118.2534  L 28.98392 123.332852  L 18.557909 133.072114  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_138">
+    <path d="M 21.690397 117.331863  L 26.971071 110.715721  L 21.966717 98.076478  L 11.214846 98.861464  L 11.214846 108.113456  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_139">
+    <path d="M 21.690397 108.549543  L 11.214846 117.76795  L 11.214846 127.019942  L 21.966717 127.804928  L 26.971071 115.165685  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_140">
+    <path d="M 16.407934 76.480667  L 11.214846 75.919275  L 11.214846 67.030619  L 15.775292 68.99148  L 19.580919 72.544478  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_141">
+    <path d="M 11.214846 158.850788  L 11.214846 149.962132  L 16.407934 149.400739  L 19.580919 153.336928  L 15.775292 156.889926  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_142">
+    <path d="M 107.517798 196.279659  L 123.922243 211.066481  L 125.0188 194.843  L 114.707506 191.197809  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_143">
+    <path d="M 107.583907 196.233538  L 114.684347 191.212559  L 110.874981 182.095814  L 104.934286 179.268194  L 95.14535 184.986574  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_144">
+    <path d="M 114.707506 34.683598  L 125.0188 31.038406  L 123.922243 14.814925  L 107.517798 29.601747  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_145">
+    <path d="M 107.583907 29.647868  L 95.14535 40.894832  L 104.934286 46.613213  L 110.874981 43.785592  L 114.684347 34.668847  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_146">
+    <path d="M 178.77608 122.985727  L 177.913792 122.847115  L 163.145054 126.335709  L 169.904938 135.85184  L 178.77608 138.66496  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_147">
+    <path d="M 163.145054 99.545697  L 177.913792 103.034292  L 178.77608 102.895679  L 178.77608 87.216446  L 169.904938 90.029567  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_148">
+    <path d="M 42.449609 91.382532  L 48.354823 92.544886  L 46.348803 88.080299  L 41.529461 86.107534  L 38.450822 86.582112  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_149">
+    <path d="M 46.348803 137.801107  L 48.354823 133.33652  L 42.449609 134.498874  L 38.450822 139.299295  L 41.529461 139.773872  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_150">
+    <path d="M 11.214846 106.568064  L 11.214846 89.671523  L 20.553343 92.176659  L 25.86771 101.926839  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_151">
+    <path d="M 169.290345 252.643931  L 178.77608 261.249737  L 178.77608 251.370011  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_152">
+    <path d="M 178.77608 -25.488605  L 178.77608 -35.368331  L 169.290345 -26.762525  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_153">
+    <path d="M 49.827902 85.123052  L 55.449459 87.499594  L 60.945427 94.282434  L 59.709248 95.312555  L 45.740061 94.910166  L 37.060551 88.434725  L 49.635634 85.092722  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_154">
+    <path d="M 45.740061 130.97124  L 59.709248 130.568852  L 60.945427 131.598973  L 55.449459 138.381812  L 49.827902 140.758354  L 49.635634 140.788684  L 37.060551 137.446681  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_155">
+    <path d="M 41.936367 125.589441  L 30.856209 126.310904  L 48.294173 142.160376  L 51.080446 133.339439  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_156">
+    <path d="M 51.080446 92.541967  L 48.294173 83.72103  L 30.856209 99.570502  L 41.936367 100.291965  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_157">
+    <path d="M 53.819583 147.271494  L 70.614481 162.50016  L 73.23197 159.398443  L 69.143428 146.041805  L 68.443394 145.660806  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_158">
+    <path d="M 53.819583 78.609912  L 68.443394 80.2206  L 69.143428 79.839601  L 73.23197 66.482963  L 70.614481 63.381247  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_159">
+    <path d="M 11.214846 98.781677  L 21.773765 98.201694  L 22.164145 97.741411  L 17.712233 84.805755  L 11.214846 80.984403  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_160">
+    <path d="M 17.712233 141.075651  L 22.164145 128.139995  L 21.773765 127.679712  L 11.214846 127.099729  L 11.214846 144.897003  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_161">
+    <path d="M 178.77608 165.835751  L 178.77608 147.682499  L 165.938191 151.363119  L 174.648086 164.792692  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_162">
+    <path d="M 178.77608 78.198907  L 178.77608 60.045655  L 174.648086 61.088715  L 165.938191 74.518287  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_163">
+    <path d="M 46.899793 87.328735  L 51.117956 87.142631  L 48.981708 85.909249  L 38.768149 81.67468  L 42.317734 85.27708  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_164">
+    <path d="M 38.768149 144.206726  L 48.981708 139.972157  L 51.117956 138.738776  L 46.899793 138.552672  L 42.317734 140.604326  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_165">
+    <path d="M 142.656941 228.318342  L 159.224368 243.398214  L 160.81368 241.181019  L 157.216079 227.692873  L 152.032825 225.476874  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_166">
+    <path d="M 142.656941 -2.436936  L 152.032825 0.404532  L 157.216079 -1.811466  L 160.81368 -15.299613  L 159.224368 -17.516807  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_167">
+    <path d="M 137.289745 112.267731  L 124.048577 111.798101  L 133.623239 117.077189  L 136.027747 117.768119  L 148.630865 117.559837  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_168">
+    <path d="M 133.623239 108.804217  L 124.048577 114.083306  L 137.289745 113.613676  L 148.630865 108.321569  L 136.027747 108.113287  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_169">
+    <path d="M 94.283397 112.89609  L 111.371133 109.985121  L 123.081408 112.977366  L 111.310384 115.752576  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_170">
+    <path d="M 150.026134 215.274698  L 163.360969 209.704555  L 163.4462 209.493698  L 157.638187 199.438804  L 143.516133 200.744058  L 138.760521 210.880657  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_171">
+    <path d="M 157.638187 26.442603  L 163.4462 16.387708  L 163.360969 16.176851  L 150.026134 10.606708  L 138.760521 15.000749  L 143.516133 25.137348  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_172">
+    <path d="M 89.701041 100.819838  L 93.163104 102.693786  L 87.26998 110.684485  L 79.635031 109.505291  L 68.805099 103.218522  L 69.115719 102.454092  L 82.611872 99.990976  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_173">
+    <path d="M 108.741769 151.084164  L 102.686559 142.554937  L 85.900146 144.354131  L 90.276234 157.424383  L 95.431238 160.200836  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_174">
+    <path d="M 85.900146 81.527275  L 102.686559 83.326469  L 108.741769 74.797242  L 95.431238 65.68057  L 90.276234 68.457024  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-patch_175">
+    <path d="M 86.354455 120.166726  L 98.520293 120.65613  L 92.317522 124.133501  L 87.326215 125.488506  L 79.88061 126.155827  L 76.371244 123.036437  z " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="#17365d" opacity="0.09" stroke="#17365d" stroke-width="0.62" stroke-linejoin="miter" />
+   </g>
+   <g id="hero_manifolds-line2d_6">
+    <path d="M 11.214846 157.992628  L 21.572512 152.539319  L 30.073965 148.241948  L 38.422845 144.184963  L 50.759901 138.500745  L 60.35776 134.349476  L 71.332795 129.913357  L 78.676456 127.142715  L 87.544634 124.024151  L 95.952357 121.315573  L 102.167102 119.482631  L 112.932485 116.689646  L 122.395864 114.704544  L 127.200202 113.904641  L 133.489958 113.140817  L 136.885771 112.940703  L 133.489958 112.740589  L 127.200202 111.976766  L 122.395864 111.176862  L 118.37228 110.393324  L 109.404437 108.333707  L 98.123161 105.223132  L 89.753651 102.593175  L 81.180997 99.645354  L 71.332795 95.968049  L 64.561536 93.271494  L 52.882302 88.319631  L 43.943971 84.287198  L 33.741014 79.441701  L 21.572512 73.342088  L 11.214846 67.888778  L 11.214846 67.888778  " clip-path="url(#hero_manifolds-p9a5ef9d738)" fill="none" stroke="#8e2a3f" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-patch_176">
+    <path d="M 32.16 186.210703  L 32.16 39.670703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-patch_177">
+    <path d="M 32.16 186.210703  L 208.099296 186.210703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-text_8">
+    <g transform="translate(32.16 11.670703) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="hero_manifolds-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+      <path id="hero_manifolds-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+      <path id="hero_manifolds-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      <path id="hero_manifolds-LinLibertineO-46" d="M 1811 2067  C 2355 2067 2374 1920 2394 1632  C 2432 1594 2566 1594 2605 1632  C 2598 1792 2592 1971 2592 2195  C 2592 2406 2598 2579 2605 2746  C 2566 2784 2432 2784 2394 2746  C 2374 2394 2355 2310 1811 2310  L 1216 2310  L 1216 3462  C 1216 3808 1293 3872 1574 3872  L 1862 3872  C 2541 3872 2701 3616 2842 3174  C 2918 3174 2989 3187 3040 3206  C 3002 3469 2906 4083 2899 4134  C 2893 4147 2886 4154 2874 4154  C 2758 4128 2733 4128 2573 4128  L 941 4128  C 736 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 339 -6 659 0 947 0  C 1235 0 1549 -6 1773 -13  C 1811 26 1811 160 1773 198  C 1325 218 1216 250 1216 781  L 1216 2067  L 1811 2067  z " transform="scale(0.015625)" />
+      <path id="hero_manifolds-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+      <path id="hero_manifolds-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+      <path id="hero_manifolds-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+      <path id="hero_manifolds-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+      <path id="hero_manifolds-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+      <path id="hero_manifolds-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+      <path id="hero_manifolds-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#hero_manifolds-LinLibertineO-28" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-61" transform="translate(29.799988 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-29" transform="translate(75.499985 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(105.299973 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(130.299957 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-46" transform="translate(155.299942 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-6f" transform="translate(203.799927 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-6c" transform="translate(254.199921 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-64" transform="translate(280.599915 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-65" transform="translate(331.199905 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-64" transform="translate(375.899902 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(426.499893 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-63" transform="translate(451.499878 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-75" transform="translate(494.299866 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-62" transform="translate(547.399857 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-69" transform="translate(596.699844 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-63" transform="translate(623.799835 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(666.599823 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-61" transform="translate(691.599808 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-74" transform="translate(737.299805 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-6c" transform="translate(768.899796 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-61" transform="translate(795.299789 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-73" transform="translate(840.999786 0)" />
+    </g>
+   </g>
+   <g id="hero_manifolds-line2d_7">
+    <defs>
+     <path id="hero_manifolds-m8eb9ead779" d="M -0 3.535534  L 3.535534 0  L 0 -3.535534  L -3.535534 -0  z " stroke-width="1.2" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#hero_manifolds-p9a5ef9d738)">
+     <use xlink:href="#hero_manifolds-m8eb9ead779" x="136.885771" y="112.940703" fill="#fbf9f4" stroke="#8e2a3f" stroke-width="1.2" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="hero_manifolds-legend_1">
+    <g id="hero_manifolds-line2d_8">
+     <path d="M 74.049648 27.132803  L 80.449648 27.132803  L 86.849648 27.132803  " fill="none" stroke="#8e2a3f" stroke-width="1.8" stroke-linecap="square" />
+    </g>
+    <g id="hero_manifolds-text_9">
+     <g transform="translate(90.449648 29.932803) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_manifolds-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_manifolds-LinLibertineO-46" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6f" transform="translate(48.499985 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6c" transform="translate(98.899979 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-64" transform="translate(125.299973 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(175.899963 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-63" transform="translate(200.899948 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-75" transform="translate(243.699936 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-72" transform="translate(296.799927 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-76" transform="translate(333.999924 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-65" transform="translate(383.699921 0)" />
+     </g>
+    </g>
+    <g id="hero_manifolds-line2d_9">
+     <g>
+      <use xlink:href="#hero_manifolds-m8eb9ead779" x="139.522148" y="27.132803" fill="#fbf9f4" stroke="#8e2a3f" stroke-width="1.2" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="hero_manifolds-text_10">
+     <g transform="translate(149.522148 29.932803) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_manifolds-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_manifolds-LinLibertineO-43" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-75" transform="translate(64.599991 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-73" transform="translate(117.699982 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-70" transform="translate(156.699966 0)" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="hero_manifolds-axes_2">
+   <g id="hero_manifolds-patch_178">
+    <path d="M 250.798125 170.443344  L 426.737421 170.443344  L 426.737421 55.438062  L 250.798125 55.438062  L 250.798125 170.443344  z " fill="none" />
+   </g>
+   <g id="hero_manifolds-matplotlib.axis_3">
+    <g id="hero_manifolds-xtick_3">
+     <g id="hero_manifolds-line2d_10">
+      <g>
+       <use xlink:href="#hero_manifolds-m5f0a94ad88" x="283.744799" y="170.443344" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_manifolds-text_11">
+      <g transform="translate(279.664799 182.527094) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_manifolds-LinLibertineO-2212" />
+       <use xlink:href="#hero_manifolds-LinLibertineO-32" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_manifolds-xtick_4">
+     <g id="hero_manifolds-line2d_11">
+      <g>
+       <use xlink:href="#hero_manifolds-m5f0a94ad88" x="338.767773" y="170.443344" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_manifolds-text_12">
+      <g transform="translate(336.887773 182.527094) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_manifolds-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_manifolds-xtick_5">
+     <g id="hero_manifolds-line2d_12">
+      <g>
+       <use xlink:href="#hero_manifolds-m5f0a94ad88" x="393.790747" y="170.443344" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_manifolds-text_13">
+      <g transform="translate(391.910747 182.527094) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_manifolds-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_manifolds-text_14">
+     <g transform="translate(316.402773 194.681313) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_manifolds-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="hero_manifolds-LinLibertineO-6a" d="M 634 3834  C 634 3667 787 3501 941 3501  C 1120 3501 1274 3667 1274 3808  C 1274 3962 1139 4141 966 4141  C 813 4141 634 3987 634 3834  z M 723 2029  L 723 486  C 723 -358 698 -1146 378 -1146  C 307 -1146 224 -1120 179 -1075  C 115 -1011 38 -909 -102 -909  C -173 -909 -307 -1037 -307 -1152  C -307 -1338 -77 -1427 45 -1427  C 179 -1427 512 -1408 749 -1210  C 1050 -966 1229 -506 1229 704  L 1229 2054  C 1229 2374 1254 2784 1254 2784  C 1254 2810 1222 2829 1171 2829  C 992 2758 736 2701 294 2643  C 282 2605 294 2502 307 2464  C 653 2432 723 2394 723 2029  z " transform="scale(0.015625)" />
+       <path id="hero_manifolds-LinLibertineOI-58" d="M 858 4000  C 851 3974 890 3968 947 3955  C 1050 3936 1229 3885 1408 3514  L 2035 2202  C 2067 2144 2086 2093 2086 2048  C 2086 2035 2086 2022 2086 2010  C 2080 1971 2042 1914 1997 1862  L 922 666  C 749 474 480 192 122 173  C 83 173 51 160 45 128  L 19 0  L 19 -13  C 205 -6 358 0 538 0  C 781 0 941 -6 1229 -13  L 1248 0  L 1274 128  C 1274 147 1274 166 1242 173  L 1126 186  C 1011 192 973 230 973 282  C 973 333 1024 410 1094 493  L 2131 1651  C 2182 1702 2227 1741 2240 1741  C 2266 1741 2291 1722 2317 1670  L 2893 467  C 2931 378 2963 314 2963 275  C 2963 218 2906 198 2758 186  L 2630 173  C 2605 173 2592 154 2586 128  L 2560 0  L 2579 -13  C 2867 -6 3206 0 3347 0  C 3488 0 3744 -6 3994 -13  L 4006 0  L 4032 128  C 4032 147 4026 173 3994 173  C 3725 192 3558 403 3437 653  L 2752 1997  C 2714 2061 2688 2118 2688 2170  C 2688 2182 2688 2195 2694 2208  C 2707 2266 2746 2323 2816 2400  L 3840 3533  C 4051 3763 4224 3942 4595 3955  C 4646 3955 4659 3981 4659 4000  L 4685 4128  L 4672 4141  C 4422 4134 4211 4128 4070 4128  C 3930 4128 3712 4134 3462 4141  L 3450 4128  L 3424 4000  C 3418 3968 3437 3955 3462 3955  L 3642 3942  C 3718 3936 3750 3910 3750 3872  C 3750 3821 3699 3750 3622 3661  L 2611 2541  C 2566 2490 2534 2464 2515 2464  C 2502 2464 2483 2490 2458 2534  L 1946 3661  C 1907 3738 1875 3802 1875 3846  C 1875 3898 1920 3930 2029 3942  L 2234 3955  C 2246 3955 2266 3968 2272 4000  L 2291 4122  C 2285 4122 2285 4141 2285 4141  C 1997 4134 1683 4128 1536 4128  C 1389 4128 1146 4134 902 4141  L 883 4122  L 858 4000  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_manifolds-LinLibertineO-50" transform="translate(0 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-72" transform="translate(54.099991 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6f" transform="translate(91.299988 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6a" transform="translate(141.699982 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-65" transform="translate(168.899979 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-63" transform="translate(213.599976 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-74" transform="translate(256.399963 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-65" transform="translate(287.999954 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-64" transform="translate(332.699951 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(383.299942 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(408.299927 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineOI-58" transform="translate(433.299911 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="hero_manifolds-matplotlib.axis_4">
+    <g id="hero_manifolds-ytick_4">
+     <g id="hero_manifolds-line2d_13">
+      <g>
+       <use xlink:href="#hero_manifolds-m12623cf761" x="250.798125" y="167.963677" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_manifolds-text_15">
+      <g transform="translate(236.138125 170.755552) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_manifolds-LinLibertineO-2212" />
+       <use xlink:href="#hero_manifolds-LinLibertineO-32" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_manifolds-ytick_5">
+     <g id="hero_manifolds-line2d_14">
+      <g>
+       <use xlink:href="#hero_manifolds-m12623cf761" x="250.798125" y="112.940703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_manifolds-text_16">
+      <g transform="translate(240.538125 115.732578) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_manifolds-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_manifolds-ytick_6">
+     <g id="hero_manifolds-line2d_15">
+      <g>
+       <use xlink:href="#hero_manifolds-m12623cf761" x="250.798125" y="57.917729" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="hero_manifolds-text_17">
+      <g transform="translate(240.538125 60.709604) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#hero_manifolds-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="hero_manifolds-text_18">
+     <g transform="translate(230.031562 134.945703) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_manifolds-LinLibertineOI-59" d="M 2150 486  L 2394 1715  C 2413 1824 2438 1914 2483 1984  L 3603 3616  C 3738 3808 3821 3923 4045 3942  L 4211 3955  C 4230 3987 4256 4115 4237 4141  C 4051 4134 3866 4128 3725 4128  C 3584 4128 3386 4134 3142 4141  C 3123 4115 3117 3981 3130 3955  L 3334 3936  C 3488 3917 3494 3872 3366 3686  L 2355 2144  L 2330 2144  L 1786 3686  C 1722 3853 1702 3910 1920 3936  L 2131 3955  C 2150 3987 2157 4115 2144 4141  C 1894 4134 1702 4128 1459 4128  C 1222 4128 973 4134 794 4141  C 774 4109 787 3987 806 3955  L 902 3942  C 1114 3910 1165 3840 1293 3501  L 1882 1933  C 1894 1888 1901 1843 1901 1818  C 1901 1779 1894 1722 1882 1658  L 1658 486  C 1626 307 1523 218 1261 192  L 1062 173  C 1037 147 1024 45 1050 -13  C 1338 -6 1568 0 1818 0  C 2061 0 2349 -6 2630 -13  C 2650 13 2669 141 2650 173  L 2432 192  C 2182 211 2112 294 2150 486  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_manifolds-LinLibertineO-50" transform="translate(0 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-72" transform="translate(54.099991 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6f" transform="translate(91.299988 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6a" transform="translate(141.699982 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-65" transform="translate(168.899979 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-63" transform="translate(213.599976 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-74" transform="translate(256.399963 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-65" transform="translate(287.999954 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-64" transform="translate(332.699951 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(383.299942 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(408.299927 0.203125)" />
+      <use xlink:href="#hero_manifolds-LinLibertineOI-59" transform="translate(433.299911 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="hero_manifolds-line2d_16">
+    <path d="M 336.082741 73.008314  L 336.101039 70.382826  L 336.154686 68.480562  L 336.240026 67.431063  L 336.351244 67.305962  L 336.480761 68.113704  L 336.619747 69.799303  L 336.758735 72.247801  L 336.888251 75.29244  L 336.999469 78.725671  L 337.084808 82.313532  L 337.138457 85.811527  L 337.156754 88.981269  L 337.138457 91.60676  L 337.084808 93.50902  L 336.999469 94.558517  L 336.888251 94.683621  L 336.758735 93.875882  L 336.619747 92.190279  L 336.48076 89.741779  L 336.351244 86.697143  L 336.240027 83.263915  L 336.154686 79.67605  L 336.101039 76.178053  L 336.082741 73.008314  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#c7cdd4" stroke-width="0.7" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_17">
+    <path d="M 349.542167 73.471243  L 349.468743 70.842601  L 349.253465 68.931088  L 348.911021 67.866876  L 348.464727 67.722599  L 347.945012 68.508011  L 347.387288 70.169647  L 346.829565 72.594181  L 346.309849 75.616491  L 345.863557 79.030547  L 345.52111 82.603694  L 345.305833 86.09244  L 345.232409 89.259027  L 345.305833 91.887672  L 345.521111 93.799182  L 345.863557 94.863392  L 346.309849 95.007672  L 346.829564 94.222263  L 347.387288 92.560623  L 347.945012 90.136086  L 348.464727 87.11378  L 348.911019 83.699727  L 349.253465 80.126576  L 349.468745 76.637828  L 349.542167 73.471243  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#c7cdd4" stroke-width="0.7" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_18">
+    <path d="M 322.7265 74.079963  L 322.835817 71.447173  L 323.156327 69.523497  L 323.666171 68.439938  L 324.330627 68.270447  L 325.104398 69.026496  L 325.934754 70.656623  L 326.765111 73.049648  L 327.538882 76.042595  L 328.203337 79.431436  L 328.71318 82.985236  L 329.033694 86.46182  L 329.143009 89.624259  L 329.033694 92.257053  L 328.71318 94.180725  L 328.203337 95.264282  L 327.538882 95.433775  L 326.765112 94.677729  L 325.934753 93.047599  L 325.104397 90.654572  L 324.330627 87.661628  L 323.666174 84.272789  L 323.156327 80.718985  L 322.835814 77.2424  L 322.7265 74.079963  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#c7cdd4" stroke-width="0.7" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_19">
+    <path d="M 362.587539 75.450962  L 362.425214 72.808829  L 361.949284 70.85776  L 361.192217 69.730626  L 360.205562 69.504346  L 359.056586 70.194264  L 357.823585 71.753422  L 356.590585 74.075479  L 355.441609 77.002294  L 354.454957 80.334347  L 353.697886 83.844572  L 353.221955 87.293762  L 353.059632 90.446859  L 353.221956 93.088995  L 353.697886 95.04006  L 354.454957 96.167192  L 355.441609 96.393475  L 356.590583 95.70356  L 357.823586 94.144398  L 359.056588 91.822339  L 360.205562 88.895527  L 361.192212 85.563477  L 361.949285 82.053248  L 362.425218 78.604056  L 362.587539 75.450962  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#c7cdd4" stroke-width="0.7" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_20">
+    <path d="M 309.986715 76.645009  L 310.182851 73.994739  L 310.757907 72.019813  L 311.672663 70.854727  L 312.864821 70.578989  L 314.253111 71.21131  L 315.742927 72.70866  L 317.232743 74.968908  L 318.621033 77.838127  L 319.813189 81.12072  L 320.727945 84.592995  L 321.303007 88.018327  L 321.499138 91.163287  L 321.303006 93.81356  L 320.727945 95.788483  L 319.81319 96.953566  L 318.621033 97.229308  L 317.232745 96.596989  L 315.742926 95.099636  L 314.253109 92.839385  L 312.864821 89.970169  L 311.672667 86.687579  L 310.757907 83.215301  L 310.182846 79.789966  L 309.986715 76.645009  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#c7cdd4" stroke-width="0.7" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_21">
+    <path d="M 374.71753 78.871391  L 374.472543 76.205948  L 373.754251 74.186537  L 372.611653 72.950691  L 371.122554 72.582732  L 369.388474 73.107661  L 367.527578 74.489765  L 365.666684 76.634768  L 363.932603 79.396594  L 362.443508 82.586967  L 361.300906 85.98848  L 360.582612 89.369328  L 360.337627 92.499116  L 360.582612 95.164561  L 361.300907 97.183968  L 362.443508 98.419813  L 363.932603 98.787775  L 365.666682 98.262848  L 367.527579 96.880741  L 369.388476 94.735737  L 371.122554 91.973912  L 372.611647 88.783542  L 373.754252 85.382026  L 374.472549 82.001176  L 374.71753 78.871391  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#c7cdd4" stroke-width="0.7" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_22">
+    <path d="M 298.352971 80.604879  L 298.628387 77.927623  L 299.435891 75.873577  L 300.720404 74.582634  L 302.394451 74.142871  L 304.34391 74.584183  L 306.435931 75.876555  L 308.527954 77.931826  L 310.477412 80.610036  L 312.151456 83.728605  L 313.435971 87.075022  L 314.24348 90.421234  L 314.518892 93.539208  L 314.24348 96.216467  L 313.43597 98.27051  L 312.151457 99.56145  L 310.477412 100.001216  L 308.527957 99.559906  L 306.43593 98.267531  L 304.343907 96.212259  L 302.394451 93.534051  L 300.72041 90.415484  L 299.43589 87.069065  L 298.62838 83.72285  L 298.352971 80.604879  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#c7cdd4" stroke-width="0.7" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_23">
+    <path d="M 385.465993 83.601084  L 385.147758 80.90341  L 384.214707 78.789498  L 382.730488 77.403327  L 380.796171 76.839456  L 378.543624 77.136242  L 376.126348 78.273519  L 373.709074 80.173695  L 371.456527 82.70738  L 369.522214 85.701841  L 368.03799 88.953028  L 367.104936 92.239375  L 366.786705 95.336932  L 367.104936 98.034608  L 368.037991 100.148517  L 369.522213 101.534687  L 371.456527 102.09856  L 373.70907 101.801776  L 376.12635 100.664495  L 378.543628 98.764318  L 380.796171 96.230636  L 382.730481 93.236177  L 384.214708 89.984986  L 385.147766 86.698638  L 385.465993 83.601084  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#c7cdd4" stroke-width="0.7" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_24">
+    <path d="M 288.272345 85.807396  L 288.616457 83.094686  L 289.625376 80.936691  L 291.230284 79.480396  L 293.321888 78.825136  L 295.757597 79.015498  L 298.37143 80.038569  L 300.985264 81.824537  L 303.420973 84.251798  L 305.512573 87.15487  L 307.117483 90.335934  L 308.126409 93.578197  L 308.470516 96.660719  L 308.126408 99.37343  L 307.117483 101.531422  L 305.512574 102.987716  L 303.420973 103.642978  L 300.985268 103.452618  L 298.371429 102.429545  L 295.757594 100.643574  L 293.321888 98.216317  L 291.230292 95.313246  L 289.625376 92.13218  L 288.616449 88.889914  L 288.272345 85.807396  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#c7cdd4" stroke-width="0.7" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_25">
+    <path d="M 394.419869 89.458282  L 394.040616 86.720693  L 392.928663 84.489752  L 391.159861 82.91742  L 388.854659 82.110934  L 386.170211 82.125191  L 383.289449 82.959278  L 380.408688 84.556263  L 377.72424 86.807418  L 375.419043 89.559266  L 373.650236 92.624292  L 372.538279 95.793609  L 372.15903 98.851251  L 372.53828 101.588842  L 373.650237 103.81978  L 375.419043 105.392111  L 377.72424 106.198599  L 380.408684 106.184344  L 383.289451 105.350254  L 386.170216 103.753268  L 388.854659 101.502115  L 391.159852 98.750269  L 392.928664 95.68524  L 394.040625 92.515923  L 394.419869 89.458282  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#c7cdd4" stroke-width="0.7" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_26">
+    <path d="M 280.13223 92.05263  L 280.531814 89.297361  L 281.703377 87.014584  L 283.567003 85.359795  L 285.995784 84.445847  L 288.824142 84.334963  L 291.859338 85.034756  L 294.894535 86.497448  L 297.722893 88.623462  L 300.151668 91.267847  L 302.015299 94.250417  L 303.186868 97.367897  L 303.586447 100.407859  L 303.186867 103.16313  L 302.015298 105.445905  L 300.151669 107.100692  L 297.722893 108.014642  L 294.894539 108.125528  L 291.859336 107.425733  L 288.824138 105.963039  L 285.995784 103.837028  L 283.567013 101.192644  L 281.703376 98.210072  L 280.531805 95.092591  L 280.13223 92.05263  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#c7cdd4" stroke-width="0.7" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_27">
+    <path d="M 401.235066 96.217897  L 400.809369 93.434243  L 399.561246 91.068241  L 397.575835 89.281068  L 394.988337 88.194587  L 391.975149 87.882786  L 388.741607 88.366969  L 385.508066 89.614052  L 382.494878 91.539148  L 379.907385 94.011002  L 377.921969 96.861186  L 376.67384 99.895442  L 376.248149 102.907019  L 376.673841 105.690675  L 377.92197 108.056674  L 379.907385 109.843847  L 382.494878 110.930329  L 385.508061 111.242132  L 388.741609 110.757946  L 391.975154 109.510863  L 394.988337 107.585768  L 397.575825 105.113916  L 399.561247 102.26373  L 400.80938 99.229473  L 401.235066 96.217897  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#c7cdd4" stroke-width="0.7" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_28">
+    <path d="M 274.245445 99.100582  L 274.685147 96.297283  L 275.97433 93.873685  L 278.025057 91.994889  L 280.697678 90.789004  L 283.809993 90.338152  L 287.149911 90.673118  L 290.489829 91.770981  L 293.602144 93.557028  L 296.274759 95.909476  L 298.325491 98.668039  L 299.614681 101.644697  L 300.054376 104.63663  L 299.61468 107.43993  L 298.32549 109.863527  L 296.27476 111.742321  L 293.602144 112.948208  L 290.489834 113.39906  L 287.149909 113.064095  L 283.809988 111.96623  L 280.697678 110.180184  L 278.025068 107.827737  L 275.974329 105.069173  L 274.685136 102.092514  L 274.245445 99.100582  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#c7cdd4" stroke-width="0.7" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_29">
+    <path d="M 405.64968 103.620159  L 405.193899 100.786061  L 403.85757 98.272159  L 401.731849 96.249718  L 398.961489 94.856624  L 395.735358 94.187765  L 392.273299 94.288779  L 388.81124 95.152693  L 385.585108 96.720732  L 382.814755 98.885973  L 380.689028 101.500888  L 379.352693 104.387243  L 378.896917 107.348377  L 379.352693 110.182476  L 380.689029 112.696376  L 382.814754 114.718818  L 385.585108 116.111913  L 388.811235 116.780772  L 392.273301 116.679756  L 395.735363 115.815843  L 398.961489 114.247804  L 401.731838 112.082565  L 403.857571 109.467648  L 405.19391 106.581293  L 405.64968 103.620159  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#c7cdd4" stroke-width="0.7" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_30">
+    <path d="M 270.838218 106.680401  L 271.301139 103.825448  L 272.6584 101.250402  L 274.817419 99.130696  L 277.631174 97.610841  L 280.90784 96.794368  L 284.424129 96.736973  L 287.940418 97.442477  L 291.217084 98.862902  L 294.030833 100.901382  L 296.189857 103.419033  L 297.547125 106.244242  L 298.01004 109.184522  L 297.547125 112.039476  L 296.189856 114.614522  L 294.030834 116.734227  L 291.217084 118.254082  L 287.940423 119.070556  L 284.424127 119.12795  L 280.907835 118.422446  L 277.631174 117.002022  L 274.817431 114.963542  L 272.658399 112.445891  L 271.301127 109.62068  L 270.838218 106.680401  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#c7cdd4" stroke-width="0.7" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_31">
+    <path d="M 407.49406 111.380605  L 407.02571 108.493622  L 405.65253 105.824663  L 403.468188 103.55557  L 400.621431 101.841025  L 397.306334 100.797832  L 393.748803 100.497136  L 390.191272 100.95934  L 386.876174 102.153044  L 384.029424 103.996835  L 381.845076 106.365098  L 380.471889 109.096395  L 380.003545 112.004644  L 380.47189 114.891628  L 381.845077 117.560586  L 384.029423 119.82968  L 386.876174 121.544225  L 390.191266 122.587418  L 393.748805 122.888113  L 397.306339 122.42591  L 400.621431 121.232205  L 403.468176 119.388415  L 405.652531 117.020152  L 407.025722 114.288855  L 407.49406 111.380605  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#c7cdd4" stroke-width="0.7" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_32">
+    <path d="M 270.041485 114.500801  L 270.509836 111.592554  L 271.883016 108.861253  L 274.067358 106.492989  L 276.914114 104.649201  L 280.229212 103.455501  L 283.786743 102.993293  L 287.344274 103.293983  L 290.659372 104.337181  L 293.506122 106.051728  L 295.690469 108.320821  L 297.063656 110.989775  L 297.532 113.876762  L 297.063655 116.785009  L 295.690468 119.51631  L 293.506123 121.884573  L 290.659372 123.728362  L 287.344279 124.922061  L 283.786741 125.38427  L 280.229206 125.083579  L 276.914114 124.040381  L 274.067369 122.325834  L 271.883015 120.056742  L 270.509824 117.387787  L 270.041485 114.500801  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_33">
+    <path d="M 406.697328 119.201005  L 406.234407 116.260728  L 404.877146 113.435514  L 402.718127 110.917863  L 399.904372 108.879384  L 396.627706 107.458965  L 393.111417 106.753456  L 389.595127 106.810846  L 386.318461 107.627324  L 383.504713 109.147182  L 381.345688 111.266886  L 379.98842 113.841928  L 379.525506 116.696884  L 379.988421 119.637161  L 381.345689 122.462375  L 383.504712 124.980027  L 386.318461 127.018505  L 389.595122 128.438924  L 393.111419 129.144433  L 396.627711 129.087044  L 399.904372 128.270565  L 402.718115 126.750707  L 404.877147 124.631003  L 406.234418 122.055962  L 406.697328 119.201005  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_34">
+    <path d="M 271.885865 122.261247  L 272.341647 119.300114  L 273.677975 116.413757  L 275.803697 113.798841  L 278.574056 111.633602  L 281.800188 110.065568  L 285.262247 109.20165  L 288.724306 109.10063  L 291.950438 109.769493  L 294.720791 111.162591  L 296.846518 113.185031  L 298.182853 115.698927  L 298.638628 118.533029  L 298.182852 121.494161  L 296.846517 124.38052  L 294.720792 126.995435  L 291.950438 129.160674  L 288.724311 130.728708  L 285.262245 131.592627  L 281.800183 131.693647  L 278.574056 131.024783  L 275.803708 129.631684  L 273.677974 127.609246  L 272.341635 125.095349  L 271.885865 122.261247  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_35">
+    <path d="M 403.2901 126.780825  L 402.850399 123.788893  L 401.561216 120.812231  L 399.510489 118.05367  L 396.837867 115.701222  L 393.725553 113.91518  L 390.385635 112.817311  L 387.045716 112.482342  L 383.933402 112.933198  L 381.260786 114.139087  L 379.210055 116.01788  L 377.920865 118.441473  L 377.481169 121.244776  L 377.920866 124.236707  L 379.210056 127.213369  L 381.260785 129.971932  L 383.933402 132.324378  L 387.045711 134.110419  L 390.385637 135.208289  L 393.725558 135.54326  L 396.837867 135.092403  L 399.510478 133.886512  L 401.561217 132.00772  L 402.85041 129.584129  L 403.2901 126.780825  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_36">
+    <path d="M 276.30048 129.663509  L 276.726176 126.651933  L 277.9743 123.617675  L 279.95971 120.767491  L 282.547209 118.295639  L 285.560396 116.370547  L 288.793939 115.12346  L 292.02748 114.639271  L 295.040668 114.951077  L 297.62816 116.037561  L 299.613577 117.824734  L 300.861706 120.190728  L 301.287397 122.974387  L 300.861705 125.985962  L 299.613576 129.020222  L 297.628161 131.870406  L 295.040668 134.342258  L 292.027485 136.267348  L 288.793937 137.514438  L 285.560391 137.998626  L 282.547209 137.686819  L 279.959721 136.600333  L 277.974299 134.813164  L 276.726166 132.447169  L 276.30048 129.663509  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_37">
+    <path d="M 397.403316 133.828776  L 397.003731 130.788815  L 395.832169 127.671332  L 393.968543 124.688764  L 391.539762 122.044379  L 388.711403 119.91837  L 385.676208 118.455673  L 382.641011 117.755875  L 379.812653 117.866764  L 377.383877 118.780716  L 375.520247 120.435502  L 374.348678 122.718273  L 373.949099 125.473547  L 374.348679 128.513507  L 375.520248 131.630991  L 377.383876 134.613561  L 379.812653 137.257944  L 382.641007 139.383952  L 385.676209 140.846651  L 388.711408 141.54645  L 391.539762 141.435559  L 393.968533 140.521605  L 395.83217 138.866821  L 397.003741 136.584052  L 397.403316 133.828776  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_38">
+    <path d="M 283.115677 136.423124  L 283.49493 133.365482  L 284.606883 130.196164  L 286.375684 127.131139  L 288.680887 124.379292  L 291.365334 122.128141  L 294.246096 120.531151  L 297.126858 119.69706  L 299.811306 119.682807  L 302.116502 120.489298  L 303.885309 122.061627  L 304.997267 124.292561  L 305.376515 127.030156  L 304.997266 130.087795  L 303.885308 133.257116  L 302.116503 136.322142  L 299.811306 139.073988  L 297.126862 141.325136  L 294.246095 142.922129  L 291.36533 143.756221  L 288.680887 143.770472  L 286.375694 142.96398  L 284.606882 141.391653  L 283.49492 139.16072  L 283.115677 136.423124  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_39">
+    <path d="M 389.263201 140.074011  L 388.919089 136.99149  L 387.910169 133.749225  L 386.305262 130.568163  L 384.213658 127.66509  L 381.777948 125.237835  L 379.164115 123.45186  L 376.550282 122.428786  L 374.114572 122.238428  L 372.022973 122.893693  L 370.418062 124.349985  L 369.409137 126.507973  L 369.06503 129.220688  L 369.409138 132.303207  L 370.418063 135.545474  L 372.022972 138.726538  L 374.114572 141.629609  L 376.550278 144.056862  L 379.164117 145.842838  L 381.777952 146.865915  L 384.213658 147.05627  L 386.305253 146.401003  L 387.91017 144.944714  L 388.919097 142.786728  L 389.263201 140.074011  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_40">
+    <path d="M 292.069553 142.280322  L 292.387788 139.182766  L 293.320839 135.896418  L 294.805057 132.645232  L 296.739375 129.65077  L 298.991921 127.117091  L 301.409197 125.21691  L 303.826472 124.079628  L 306.079019 123.782846  L 308.013332 124.346722  L 309.497556 125.732891  L 310.43061 127.846795  L 310.748841 130.544475  L 310.430609 133.642029  L 309.497555 136.92838  L 308.013333 140.179567  L 306.079019 143.174027  L 303.826476 145.707704  L 301.409196 147.607888  L 298.991918 148.745171  L 296.739375 149.041951  L 294.805065 148.478072  L 293.320838 147.091907  L 292.38778 144.978004  L 292.069553 142.280322  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_41">
+    <path d="M 379.182575 145.276528  L 378.907159 142.158553  L 378.099655 138.812339  L 376.815142 135.465925  L 375.141094 132.347355  L 373.191636 129.66915  L 371.099615 127.613874  L 369.007592 126.321497  L 367.058134 125.88019  L 365.38409 126.319959  L 364.099575 127.610897  L 363.292065 129.664936  L 363.016654 132.342198  L 363.292066 135.46017  L 364.099575 138.806386  L 365.384089 142.152803  L 367.058134 145.27137  L 369.007589 147.949573  L 371.099616 150.004852  L 373.191639 151.297231  L 375.141094 151.738535  L 376.815135 151.298765  L 378.099656 150.007829  L 378.907166 147.953792  L 379.182575 145.276528  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_42">
+    <path d="M 302.818016 147.010015  L 303.063003 143.880227  L 303.781295 140.499379  L 304.923892 137.097868  L 306.412991 133.907494  L 308.147072 131.145672  L 310.007967 129.000664  L 311.868861 127.618556  L 313.602943 127.093631  L 315.092038 127.461596  L 316.23464 128.697439  L 316.952934 130.716842  L 317.197918 133.38229  L 316.952934 136.512076  L 316.234639 139.892928  L 315.092038 143.294441  L 313.602943 146.484812  L 311.868864 149.246631  L 310.007966 151.391643  L 308.147069 152.773753  L 306.412991 153.298674  L 304.923899 152.930707  L 303.781294 151.694868  L 303.062996 149.675466  L 302.818016 147.010015  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_43">
+    <path d="M 367.54883 149.236397  L 367.352695 146.091437  L 366.777638 142.666104  L 365.862883 139.193832  L 364.670724 135.911237  L 363.282434 133.042023  L 361.792619 130.781769  L 360.302803 129.284415  L 358.914513 128.652098  L 357.722356 128.927843  L 356.8076 130.092924  L 356.232539 132.067843  L 356.036407 134.718119  L 356.23254 137.863077  L 356.807601 141.288413  L 357.722356 144.760688  L 358.914513 148.043279  L 360.302801 150.912491  L 361.79262 153.172748  L 363.282436 154.670104  L 364.670724 155.302418  L 365.862878 155.02667  L 366.777639 153.861593  L 367.3527 151.886676  L 367.54883 149.236397  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_44">
+    <path d="M 314.948007 150.430444  L 315.110332 147.277347  L 315.586261 143.828156  L 316.343329 140.317933  L 317.329984 136.98588  L 318.478959 134.059069  L 319.711961 131.737007  L 320.94496 130.177844  L 322.093937 129.487932  L 323.080588 129.714217  L 323.83766 130.841347  L 324.31359 132.792408  L 324.475913 135.434548  L 324.31359 138.587642  L 323.837659 142.036837  L 323.080589 145.547061  L 322.093937 148.879112  L 320.944962 151.80592  L 319.71196 154.127986  L 318.478957 155.68715  L 317.329984 156.37706  L 316.343333 156.150772  L 315.586261 155.023646  L 315.110328 153.072586  L 314.948007 150.430444  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_45">
+    <path d="M 354.809046 151.801443  L 354.699729 148.639003  L 354.379218 145.162419  L 353.869374 141.608622  L 353.204919 138.219779  L 352.431148 135.226836  L 351.600792 132.833806  L 350.770434 131.203675  L 349.996664 130.447631  L 349.332209 130.617127  L 348.822365 131.700683  L 348.501852 133.62435  L 348.392537 136.257147  L 348.501852 139.419584  L 348.822366 142.896172  L 349.332209 146.449972  L 349.996664 149.838811  L 350.770433 152.831751  L 351.600792 155.224785  L 352.431149 156.854918  L 353.204919 157.610959  L 353.869372 157.44146  L 354.379219 156.357908  L 354.699731 154.434243  L 354.809046 151.801443  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_46">
+    <path d="M 327.993379 152.410163  L 328.066803 149.243574  L 328.282081 145.754828  L 328.624525 142.181684  L 329.070818 138.767627  L 329.590534 135.745322  L 330.148258 133.320782  L 330.70598 131.659142  L 331.225697 130.873735  L 331.671989 131.018017  L 332.014435 132.082225  L 332.229713 133.993731  L 332.303136 136.622379  L 332.229713 139.788964  L 332.014435 143.277715  L 331.671989 146.850861  L 331.225697 150.264915  L 330.705981 153.287217  L 330.148258 155.711761  L 329.590533 157.373403  L 329.070818 158.158807  L 328.624526 158.014522  L 328.282081 156.950318  L 328.066801 155.038814  L 327.993379 152.410163  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_47">
+    <path d="M 341.452805 152.873093  L 341.434506 149.703349  L 341.380859 146.205354  L 341.295519 142.617496  L 341.184301 139.184263  L 341.054785 136.139629  L 340.915799 133.691126  L 340.77681 132.005523  L 340.647295 131.197786  L 340.536077 131.322892  L 340.450738 132.372387  L 340.397089 134.274643  L 340.378792 136.900137  L 340.397089 140.069877  L 340.450738 143.567877  L 340.536076 147.155737  L 340.647295 150.588966  L 340.77681 153.633598  L 340.915799 156.082104  L 341.054785 157.76771  L 341.184301 158.575444  L 341.295519 158.450334  L 341.380859 157.400843  L 341.434507 155.498589  L 341.452805 152.873093  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_48">
+    <path d="M 302.818016 147.010015  L 314.948007 150.430444  L 327.993379 152.410163  L 341.452805 152.873093  L 354.809046 151.801443  L 367.54883 149.236397  L 379.182575 145.276528  L 389.263201 140.074011  L 397.403316 133.828776  L 403.2901 126.780825  L 406.697328 119.201005  L 407.49406 111.380605  L 405.64968 103.620159  L 401.235066 96.217897  L 394.419869 89.458282  L 385.465993 83.601084  L 374.71753 78.871391  L 362.587539 75.450962  L 349.542167 73.471243  L 336.082741 73.008314  L 322.7265 74.079963  L 309.986715 76.645009  L 298.352971 80.604879  L 288.272345 85.807396  L 280.13223 92.05263  L 274.245445 99.100582  L 270.838218 106.680401  L 270.041485 114.500801  L 271.885865 122.261247  L 276.30048 129.663509  L 283.115677 136.423124  L 292.069553 142.280322  L 302.818016 147.010015  " clip-path="url(#hero_manifolds-p4f8354676c)" fill="none" stroke="#8e2a3f" stroke-width="1.45" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-line2d_49" />
+   <g id="hero_manifolds-patch_179">
+    <path d="M 250.798125 170.443344  L 250.798125 55.438062  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-patch_180">
+    <path d="M 250.798125 170.443344  L 426.737421 170.443344  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="hero_manifolds-text_19">
+    <g transform="translate(250.798125 27.438062) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="hero_manifolds-LinLibertineO-55" d="M 1101 3347  C 1101 3878 1197 3910 1690 3930  C 1728 3968 1728 4102 1690 4141  C 1389 4134 1075 4128 826 4128  C 576 4128 314 4134 64 4141  C 26 4102 26 3968 64 3930  C 448 3910 557 3878 557 3347  L 557 1491  C 557 186 1395 -64 2054 -64  C 3366 -64 3680 749 3680 1888  L 3680 3347  C 3680 3859 3789 3885 4173 3930  C 4211 3968 4211 4102 4173 4141  C 3930 4134 3667 4128 3520 4128  C 3379 4128 3072 4134 2778 4141  C 2739 4102 2739 3968 2778 3930  C 3258 3885 3366 3866 3366 3347  L 3366 1773  C 3366 1056 3270 198 2189 198  C 1882 198 1619 314 1427 499  C 1114 800 1101 1286 1101 1702  L 1101 3347  z " transform="scale(0.015625)" />
+      <path id="hero_manifolds-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+      <path id="hero_manifolds-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+      <path id="hero_manifolds-LinLibertineO-2d" d="M 1734 1427  C 1818 1427 1907 1606 1907 1683  C 1907 1747 1882 1811 1818 1811  L 416 1811  C 339 1811 256 1664 256 1549  C 256 1485 294 1427 352 1427  L 1734 1427  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#hero_manifolds-LinLibertineO-28" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-62" transform="translate(29.799988 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-29" transform="translate(79.099976 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(108.899963 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(133.899948 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-55" transform="translate(158.899933 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-6e" transform="translate(224.999924 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-73" transform="translate(279.199921 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-68" transform="translate(318.199905 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-65" transform="translate(371.999893 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-61" transform="translate(416.69989 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-72" transform="translate(462.399887 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-65" transform="translate(499.599884 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-64" transform="translate(544.299881 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(594.899872 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-74" transform="translate(619.899857 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-77" transform="translate(651.499847 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-6f" transform="translate(726.199829 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-2d" transform="translate(776.599823 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-74" transform="translate(810.399811 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-6f" transform="translate(841.999802 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-72" transform="translate(892.399796 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-75" transform="translate(929.599792 0)" />
+     <use xlink:href="#hero_manifolds-LinLibertineO-73" transform="translate(982.699783 0)" />
+    </g>
+   </g>
+   <g id="hero_manifolds-legend_2">
+    <g id="hero_manifolds-line2d_50">
+     <path d="M 275.239648 43.18426  L 281.639648 43.18426  L 288.039648 43.18426  " fill="none" stroke="#8e2a3f" stroke-width="1.45" stroke-linecap="square" />
+    </g>
+    <g id="hero_manifolds-text_20">
+     <g transform="translate(291.639648 45.98426) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_manifolds-LinLibertineO-4f" d="M 2118 3981  C 2963 3981 3648 3277 3648 1984  C 3648 838 3098 166 2368 166  C 1587 166 851 864 851 2093  C 851 3437 1485 3981 2118 3981  z M 4262 2106  C 4262 3430 3347 4211 2202 4211  C 960 4211 237 3219 237 1984  C 237 723 1152 -64 2240 -64  C 2944 -64 3514 237 3866 742  C 4122 1101 4262 1568 4262 2106  z " transform="scale(0.015625)" />
+       <path id="hero_manifolds-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_manifolds-LinLibertineO-4f" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-75" transform="translate(70.199982 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-74" transform="translate(123.299973 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-65" transform="translate(154.899963 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-72" transform="translate(199.59996 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(236.799957 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-73" transform="translate(261.799942 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-65" transform="translate(300.799927 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-61" transform="translate(345.499924 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6d" transform="translate(391.199921 0)" />
+     </g>
+    </g>
+    <g id="hero_manifolds-line2d_51">
+     <path d="M 337.655898 43.18426  L 344.055898 43.18426  L 350.455898 43.18426  " fill="none" stroke="#17365d" stroke-width="1.05" stroke-linecap="square" />
+    </g>
+    <g id="hero_manifolds-text_21">
+     <g transform="translate(354.055898 45.98426) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="hero_manifolds-LinLibertineO-4d" d="M 4237 742  C 4269 224 4250 218 3834 198  C 3795 160 3795 26 3834 -13  C 4070 -6 4326 0 4518 0  C 4710 0 4998 -6 5216 -13  C 5254 26 5254 160 5216 198  C 4781 218 4755 243 4723 774  L 4531 3469  C 4506 3814 4538 3904 4973 3930  C 5011 3968 5011 4102 4973 4141  L 4134 4128  L 2778 883  C 2752 819 2733 794 2720 794  C 2707 794 2688 826 2669 877  L 1357 4128  L 429 4141  C 390 4102 390 3968 429 3930  C 870 3904 909 3891 864 3411  L 602 774  C 570 390 493 230 128 198  C 90 160 90 26 128 -13  C 320 -6 525 0 678 0  C 832 0 1088 -6 1280 -13  C 1318 26 1318 160 1280 198  C 858 230 819 422 858 787  L 1101 3354  L 1114 3354  L 2438 32  C 2451 -19 2496 -64 2534 -64  C 2573 -64 2598 -19 2624 32  L 4064 3418  L 4077 3418  L 4237 742  z " transform="scale(0.015625)" />
+       <path id="hero_manifolds-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#hero_manifolds-LinLibertineO-4d" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-65" transform="translate(83.899994 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-72" transform="translate(128.599991 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-69" transform="translate(165.799988 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-64" transform="translate(192.899979 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-69" transform="translate(243.499969 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-61" transform="translate(270.59996 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6e" transform="translate(316.299957 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-20" transform="translate(370.499954 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-72" transform="translate(395.499939 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-69" transform="translate(432.699936 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-6e" transform="translate(459.799927 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-67" transform="translate(513.999924 0)" />
+      <use xlink:href="#hero_manifolds-LinLibertineO-73" transform="translate(563.999908 0)" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="hero_manifolds-p9a5ef9d738">
+   <rect x="32.16" y="39.670703" width="175.939296" height="146.54" />
+  </clipPath>
+  <clipPath id="hero_manifolds-p4f8354676c">
+   <rect x="250.798125" y="55.438062" width="175.939296" height="115.005282" />
+  </clipPath>
+ </defs>
+</svg>

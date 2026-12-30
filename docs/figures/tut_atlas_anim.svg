@@ -1,0 +1,1341 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 419.90445 355.226878" role="img" aria-label="Four stages of Atlas2D covering the Crapper capillary wave sheet. The newest chart polygon is highlighted in wine while the lower cursor tracks total covered cell area." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="tut_atlas_anim-figure_1">
+  <g id="tut_atlas_anim-patch_1">
+   <path d="M 0 355.226878  L 419.90445 355.226878  L 419.90445 0  L 0 0  L 0 355.226878  z " fill="none" />
+  </g>
+  <g id="tut_atlas_anim-axes_1">
+   <g id="tut_atlas_anim-patch_2">
+    <path d="M 30.66525 86.105875  L 197.06445 86.105875  L 197.06445 25.867795  L 30.66525 25.867795  L 30.66525 86.105875  z " fill="none" />
+   </g>
+   <g id="tut_atlas_anim-matplotlib.axis_1">
+    <g id="tut_atlas_anim-xtick_1">
+     <g id="tut_atlas_anim-line2d_1">
+      <defs>
+       <path id="tut_atlas_anim-m5185a8a1b5" d="M 0 0  L 0 2.4  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="39.579493" y="86.105875" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_1">
+      <g transform="translate(35.295743 95.405742) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_atlas_anim-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+        <path id="tut_atlas_anim-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+        <path id="tut_atlas_anim-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-31" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-xtick_2">
+     <g id="tut_atlas_anim-line2d_2">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="113.86485" y="86.105875" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_2">
+      <g transform="translate(109.5811 95.405742) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_atlas_anim-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-xtick_3">
+     <g id="tut_atlas_anim-line2d_3">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="188.150207" y="86.105875" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_3">
+      <g transform="translate(183.866457 95.405742) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_atlas_anim-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-32" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-text_4">
+     <g transform="translate(90.02485 103.749508) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_atlas_anim-LinLibertineO-57" d="M 5184 3616  L 4179 832  L 4160 845  L 3283 3546  C 3168 3885 3398 3910 3616 3930  C 3654 3968 3654 4102 3616 4141  C 3354 4134 3072 4128 2816 4128  C 2605 4128 2381 4134 2176 4141  C 2138 4102 2138 3968 2176 3930  C 2515 3910 2656 3706 2714 3546  L 2861 3123  C 2880 3046 2906 2982 2906 2925  C 2906 2854 2893 2803 2848 2701  L 2016 819  L 1990 826  L 1056 3661  C 979 3885 1152 3917 1376 3930  C 1414 3968 1414 4102 1376 4141  C 1165 4134 883 4128 634 4128  C 410 4128 224 4134 38 4141  C 0 4102 0 3968 38 3930  C 326 3910 371 3898 493 3558  L 1696 96  C 1728 -6 1760 -77 1837 -77  C 1920 -77 1952 -13 2003 96  L 2957 2240  C 3008 2368 3034 2400 3066 2400  C 3091 2400 3117 2330 3155 2221  L 3891 96  C 3923 -13 3962 -77 4038 -77  C 4109 -77 4154 -6 4186 90  L 5472 3539  C 5549 3757 5670 3910 6022 3930  C 6061 3968 6061 4102 6022 4141  C 5837 4134 5632 4128 5466 4128  C 5299 4128 5018 4134 4762 4141  C 4723 4102 4723 3968 4762 3930  C 5024 3910 5280 3885 5184 3616  z " transform="scale(0.015625)" />
+       <path id="tut_atlas_anim-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="tut_atlas_anim-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+       <path id="tut_atlas_anim-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="tut_atlas_anim-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="tut_atlas_anim-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="tut_atlas_anim-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+       <path id="tut_atlas_anim-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="tut_atlas_anim-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+       <path id="tut_atlas_anim-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="tut_atlas_anim-LinLibertineOI-3bb" d="M 3194 384  L 3085 493  C 2918 326 2829 314 2701 314  C 2515 314 2496 531 2451 1370  L 2342 3642  C 2310 4397 1990 4467 1818 4467  C 1581 4467 1344 4269 1133 4026  L 1210 3917  C 1350 4013 1517 4077 1670 4077  C 1837 4077 2035 3942 2080 3059  L 2093 2784  L 134 0  L 262 -77  C 403 -26 563 -6 730 0  L 2112 2323  L 2189 806  C 2214 211 2291 -77 2592 -77  C 2765 -77 3027 134 3194 384  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-57" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(95.099991 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-76" transform="translate(140.799988 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(190.499985 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-6c" transform="translate(235.199982 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(261.599976 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-6e" transform="translate(306.299973 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-67" transform="translate(360.499969 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-74" transform="translate(410.499954 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-68" transform="translate(442.099945 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(495.899933 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(520.899918 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineOI-3bb" transform="translate(545.899902 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_atlas_anim-matplotlib.axis_2">
+    <g id="tut_atlas_anim-ytick_1">
+     <g id="tut_atlas_anim-line2d_4">
+      <defs>
+       <path id="tut_atlas_anim-mc13e910999" d="M 0 0  L -2.4 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="30.66525" y="59.446178" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_5">
+      <g transform="translate(17.99775 62.046112) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-32" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-ytick_2">
+     <g id="tut_atlas_anim-line2d_5">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="30.66525" y="30.681429" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_6">
+      <g transform="translate(17.99775 33.281363) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-text_7">
+     <g transform="translate(14.07775 69.186835) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_atlas_anim-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+       <path id="tut_atlas_anim-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="tut_atlas_anim-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+       <path id="tut_atlas_anim-LinLibertineOI-63" d="M 1338 -64  C 1798 -64 2214 262 2522 691  C 2502 755 2438 800 2381 800  C 2131 518 1875 314 1536 314  C 1427 314 1306 339 1216 461  C 1120 582 1056 704 1056 1094  C 1056 2048 1504 2611 1997 2611  C 2086 2611 2266 2579 2266 2368  C 2266 2330 2253 2278 2234 2246  C 2214 2214 2202 2150 2202 2112  C 2202 2010 2266 1907 2374 1907  C 2547 1907 2707 2035 2707 2195  C 2707 2445 2682 2810 1990 2810  C 1734 2810 1318 2637 1056 2355  C 742 2022 531 1523 531 954  C 531 736 570 448 723 243  C 851 58 1075 -64 1338 -64  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-70" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(100.399979 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(145.099976 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-64" transform="translate(189.799973 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(240.399963 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(265.399948 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineOI-63" transform="translate(290.399933 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_atlas_anim-patch_3">
+    <path d="M 77.009439 56.559545  L 124.086077 68.507808  L 147.348002 73.374135  L 151.619367 64.291402  L 80.381698 49.388691  z " clip-path="url(#tut_atlas_anim-p579c7ef004)" fill="#8e2a3f" opacity="0.28" stroke="#8e2a3f" stroke-width="1.15" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_4">
+    <path d="M 30.66525 86.105875  L 30.66525 25.867795  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-patch_5">
+    <path d="M 30.66525 86.105875  L 197.06445 86.105875  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-text_8">
+    <g transform="translate(30.66525 10.972734) scale(0.085 -0.085)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_atlas_anim-LinLibertineO-43" d="M 2285 -64  C 2906 -64 3475 230 3910 800  C 3878 858 3834 896 3763 896  C 3309 397 2874 198 2278 198  C 1414 198 819 1171 819 2106  C 819 2656 960 3117 1197 3405  C 1517 3795 1888 3974 2221 3974  C 3104 3974 3456 3450 3622 2899  C 3699 2874 3757 2893 3834 2931  C 3802 3264 3757 3571 3693 3923  C 3366 3955 3078 4211 2291 4211  C 1747 4211 1293 4013 915 3667  C 486 3277 237 2650 237 1984  C 237 870 909 -64 2285 -64  z " transform="scale(0.015625)" />
+      <path id="tut_atlas_anim-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+      <path id="tut_atlas_anim-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+      <path id="tut_atlas_anim-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-43" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-72" transform="translate(64.599991 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(101.799988 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-70" transform="translate(147.499985 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-70" transform="translate(199.399979 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(251.299973 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-72" transform="translate(295.999969 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(333.199966 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-77" transform="translate(358.199951 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(432.899933 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-76" transform="translate(478.59993 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(528.299927 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(572.999924 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(597.999908 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-74" transform="translate(643.699905 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-6c" transform="translate(675.299896 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(701.69989 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-73" transform="translate(747.399887 0)" />
+    </g>
+   </g>
+   <g id="tut_atlas_anim-text_9">
+    <g id="tut_atlas_anim-patch_6">
+     <path d="M 180.86445 14.881859  L 197.06445 14.881859  Q 199.17045 14.881859 199.17045 12.775859  L 199.17045 5.226406  Q 199.17045 3.120406 197.06445 3.120406  L 180.86445 3.120406  Q 178.75845 3.120406 178.75845 5.226406  L 178.75845 12.775859  Q 178.75845 14.881859 180.86445 14.881859  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(180.86445 10.879953) scale(0.081 -0.081)" fill="#17365d">
+     <defs>
+      <path id="tut_atlas_anim-LinLibertineOI-4e" d="M 4397 3565  C 4435 3757 4557 3923 4800 3942  L 4973 3955  C 4986 3955 5024 3974 5030 4006  L 5043 4128  L 5030 4141  C 4742 4134 4512 4128 4365 4128  C 4211 4128 3949 4134 3661 4141  L 3648 4128  L 3629 4006  C 3622 3974 3674 3955 3706 3955  L 3859 3942  C 4064 3923 4128 3802 4128 3661  C 4128 3629 4122 3597 4122 3565  L 3648 1139  C 3622 1018 3610 947 3571 947  C 3520 947 3462 1062 3328 1299  L 1773 4141  L 928 4141  L 909 4128  L 896 4006  C 890 3974 941 3962 986 3955  C 1184 3936 1318 3686 1325 3520  L 749 563  C 710 390 589 205 339 186  L 179 173  C 122 166 90 141 90 115  L 77 0  L 90 -13  C 378 -6 640 0 794 0  C 947 0 1171 -6 1459 -13  L 1472 0  L 1485 122  C 1485 154 1472 166 1446 173  L 1286 186  C 1088 198 1011 314 1011 461  C 1011 493 1011 525 1024 563  L 1459 2810  C 1504 3027 1536 3123 1581 3123  C 1619 3123 1670 3053 1754 2912  L 3347 90  C 3392 -6 3462 -64 3565 -64  C 3648 -64 3706 13 3731 134  L 4397 3565  z " transform="scale(0.015625)" />
+      <path id="tut_atlas_anim-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_atlas_anim-LinLibertineOI-4e" transform="translate(0 0.296875)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-3d" transform="translate(82.259988 0.296875)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-31" transform="translate(152.919971 0.296875)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_atlas_anim-axes_2">
+   <g id="tut_atlas_anim-patch_7">
+    <path d="M 30.66525 149.246995  L 197.06445 149.246995  L 197.06445 123.663955  L 30.66525 123.663955  L 30.66525 149.246995  z " fill="none" />
+   </g>
+   <g id="tut_atlas_anim-matplotlib.axis_3">
+    <g id="tut_atlas_anim-xtick_4">
+     <g id="tut_atlas_anim-line2d_6">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="80.849136" y="149.246995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_10">
+      <g transform="translate(79.098386 158.546862) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-xtick_5">
+     <g id="tut_atlas_anim-line2d_7">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="135.875326" y="149.246995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_11">
+      <g transform="translate(132.411076 158.546862) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-31" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-xtick_6">
+     <g id="tut_atlas_anim-line2d_8">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="190.901517" y="149.246995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_12">
+      <g transform="translate(187.437267 158.546862) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(46.499985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-text_13">
+     <g transform="translate(87.71735 166.874378) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_atlas_anim-LinLibertineO-41" d="M 1683 1811  C 1542 1811 1498 1830 1517 1894  L 2176 3552  L 2214 3552  L 2816 1811  L 1683 1811  z M 992 506  L 1344 1434  C 1376 1517 1414 1542 1568 1542  L 2918 1542  L 3290 461  C 3360 237 3117 218 2816 198  C 2778 160 2778 26 2816 -13  C 3053 -6 3405 0 3654 0  C 3917 0 4160 -6 4384 -13  C 4422 26 4422 160 4384 198  C 4134 218 3917 237 3808 550  L 2490 4211  C 2394 4154 2221 4083 2138 4083  L 685 653  C 518 256 320 218 45 198  C 6 160 6 26 45 -13  C 211 -6 416 0 614 0  C 877 0 1197 -6 1434 -13  C 1472 26 1472 160 1434 198  C 1190 211 890 237 992 506  z " transform="scale(0.015625)" />
+       <path id="tut_atlas_anim-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-41" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-63" transform="translate(69.499985 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-63" transform="translate(112.299973 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(155.09996 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-70" transform="translate(199.799957 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-74" transform="translate(251.699951 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(283.299942 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-64" transform="translate(327.999939 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(378.59993 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-63" transform="translate(403.599915 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-68" transform="translate(446.399902 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(500.19989 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-72" transform="translate(545.899887 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-74" transform="translate(583.099884 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-73" transform="translate(614.699875 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_atlas_anim-matplotlib.axis_4">
+    <g id="tut_atlas_anim-ytick_3">
+     <g id="tut_atlas_anim-line2d_9">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="30.66525" y="147.177571" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_14">
+      <g transform="translate(14.49625 149.777504) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-ytick_4">
+     <g id="tut_atlas_anim-line2d_10">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="30.66525" y="136.580166" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_15">
+      <g transform="translate(14.49625 139.1801) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-ytick_5">
+     <g id="tut_atlas_anim-line2d_11">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="30.66525" y="125.982762" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_16">
+      <g transform="translate(14.49625 128.582695) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_atlas_anim-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-text_17">
+     <g transform="translate(10.62375 150.87235) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-43" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(64.599991 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-6c" transform="translate(109.299988 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-6c" transform="translate(135.699982 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(162.099976 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(187.09996 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-72" transform="translate(232.799957 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(269.999954 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(314.699951 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_atlas_anim-line2d_12">
+    <path d="M 36.828183 145.861005  L 47.833421 140.903861  L 58.83866 137.86509  L 69.843898 135.523769  L 80.849136 132.99852  L 91.854374 131.676694  L 102.859612 129.11789  L 113.86485 128.237847  L 124.870088 128.016415  L 135.875326 127.975697  L 146.880564 127.919321  L 157.885802 127.049946  L 168.89104 127.090033  L 179.896279 127.090541  L 190.901517 127.061518  " clip-path="url(#tut_atlas_anim-p8ecbbf3dc3)" fill="none" stroke="#c7cdd4" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-line2d_13">
+    <path d="M 36.828183 145.861005  " clip-path="url(#tut_atlas_anim-p8ecbbf3dc3)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-line2d_14">
+    <defs>
+     <path id="tut_atlas_anim-mf40ef1938c" d="M 0 2.4  C 0.636487 2.4 1.246992 2.147121 1.697056 1.697056  C 2.147121 1.246992 2.4 0.636487 2.4 0  C 2.4 -0.636487 2.147121 -1.246992 1.697056 -1.697056  C 1.246992 -2.147121 0.636487 -2.4 0 -2.4  C -0.636487 -2.4 -1.246992 -2.147121 -1.697056 -1.697056  C -2.147121 -1.246992 -2.4 -0.636487 -2.4 0  C -2.4 0.636487 -2.147121 1.246992 -1.697056 1.697056  C -1.246992 2.147121 -0.636487 2.4 0 2.4  z " stroke-width="0.75" />
+    </defs>
+    <g clip-path="url(#tut_atlas_anim-p8ecbbf3dc3)">
+     <use xlink:href="#tut_atlas_anim-mf40ef1938c" x="36.828183" y="145.861005" fill="#8e2a3f" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_atlas_anim-patch_8">
+    <path d="M 30.66525 149.246995  L 30.66525 123.663955  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-patch_9">
+    <path d="M 30.66525 149.246995  L 197.06445 149.246995  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="tut_atlas_anim-axes_3">
+   <g id="tut_atlas_anim-patch_10">
+    <path d="M 248.46525 86.105875  L 414.86445 86.105875  L 414.86445 25.867795  L 248.46525 25.867795  L 248.46525 86.105875  z " fill="none" />
+   </g>
+   <g id="tut_atlas_anim-matplotlib.axis_5">
+    <g id="tut_atlas_anim-xtick_7">
+     <g id="tut_atlas_anim-line2d_15">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="257.379493" y="86.105875" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_18">
+      <g transform="translate(253.095743 95.405742) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-31" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-xtick_8">
+     <g id="tut_atlas_anim-line2d_16">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="331.66485" y="86.105875" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_19">
+      <g transform="translate(327.3811 95.405742) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-xtick_9">
+     <g id="tut_atlas_anim-line2d_17">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="405.950207" y="86.105875" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_20">
+      <g transform="translate(401.666457 95.405742) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-32" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-text_21">
+     <g transform="translate(307.82485 103.749508) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-57" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(95.099991 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-76" transform="translate(140.799988 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(190.499985 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-6c" transform="translate(235.199982 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(261.599976 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-6e" transform="translate(306.299973 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-67" transform="translate(360.499969 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-74" transform="translate(410.499954 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-68" transform="translate(442.099945 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(495.899933 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(520.899918 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineOI-3bb" transform="translate(545.899902 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_atlas_anim-matplotlib.axis_6">
+    <g id="tut_atlas_anim-ytick_6">
+     <g id="tut_atlas_anim-line2d_18">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="248.46525" y="59.446178" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_22">
+      <g transform="translate(235.79775 62.046112) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-32" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-ytick_7">
+     <g id="tut_atlas_anim-line2d_19">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="248.46525" y="30.681429" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_23">
+      <g transform="translate(235.79775 33.281363) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-text_24">
+     <g transform="translate(231.87775 69.186835) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-70" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(100.399979 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(145.099976 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-64" transform="translate(189.799973 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(240.399963 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(265.399948 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineOI-63" transform="translate(290.399933 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_atlas_anim-patch_11">
+    <path d="M 351.813905 65.596536  L 332.872974 58.812428  L 295.118458 55.902439  L 294.809439 56.559545  L 321.083055 63.227907  z " clip-path="url(#tut_atlas_anim-p8defe7a3ee)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_12">
+    <path d="M 320.75354 52.846404  L 293.946443 49.443837  L 292.546421 53.630347  L 297.036529 54.78278  L 332.096209 59.232159  L 333.021664 56.455803  z " clip-path="url(#tut_atlas_anim-p8defe7a3ee)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_13">
+    <path d="M 352.449506 65.171288  L 388.187108 72.662285  L 388.101538 69.777139  L 331.997845 56.992284  L 332.203671 59.242823  z " clip-path="url(#tut_atlas_anim-p8defe7a3ee)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_14">
+    <path d="M 385.665326 78.604332  L 389.381216 71.622812  L 352.328562 65.277479  L 318.28454 63.769779  z " clip-path="url(#tut_atlas_anim-p8defe7a3ee)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_15">
+    <path d="M 295.104225 48.876335  L 317.777139 53.541119  L 263.641339 34.987568  L 263.668078 35.461419  z " clip-path="url(#tut_atlas_anim-p8defe7a3ee)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_16">
+    <path d="M 266.870544 34.100614  L 257.379493 31.116351  L 257.379493 41.816826  L 290.160749 54.610748  L 293.835715 49.42768  z " clip-path="url(#tut_atlas_anim-p8defe7a3ee)" fill="#8e2a3f" opacity="0.28" stroke="#8e2a3f" stroke-width="1.15" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_17">
+    <path d="M 248.46525 86.105875  L 248.46525 25.867795  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-patch_18">
+    <path d="M 248.46525 86.105875  L 414.86445 86.105875  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-text_25">
+    <g transform="translate(248.46525 10.972734) scale(0.085 -0.085)" fill="#1c1c1c">
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-43" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-72" transform="translate(64.599991 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(101.799988 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-70" transform="translate(147.499985 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-70" transform="translate(199.399979 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(251.299973 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-72" transform="translate(295.999969 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(333.199966 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-77" transform="translate(358.199951 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(432.899933 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-76" transform="translate(478.59993 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(528.299927 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(572.999924 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(597.999908 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-74" transform="translate(643.699905 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-6c" transform="translate(675.299896 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(701.69989 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-73" transform="translate(747.399887 0)" />
+    </g>
+   </g>
+   <g id="tut_atlas_anim-text_26">
+    <g id="tut_atlas_anim-patch_19">
+     <path d="M 398.66445 14.881859  L 414.86445 14.881859  Q 416.97045 14.881859 416.97045 12.775859  L 416.97045 5.226406  Q 416.97045 3.120406 414.86445 3.120406  L 398.66445 3.120406  Q 396.55845 3.120406 396.55845 5.226406  L 396.55845 12.775859  Q 396.55845 14.881859 398.66445 14.881859  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(398.66445 10.879953) scale(0.081 -0.081)" fill="#17365d">
+     <defs>
+      <path id="tut_atlas_anim-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_atlas_anim-LinLibertineOI-4e" transform="translate(0 0.296875)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-3d" transform="translate(82.259988 0.296875)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-36" transform="translate(152.919971 0.296875)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_atlas_anim-axes_4">
+   <g id="tut_atlas_anim-patch_20">
+    <path d="M 248.46525 149.246995  L 414.86445 149.246995  L 414.86445 123.663955  L 248.46525 123.663955  L 248.46525 149.246995  z " fill="none" />
+   </g>
+   <g id="tut_atlas_anim-matplotlib.axis_7">
+    <g id="tut_atlas_anim-xtick_10">
+     <g id="tut_atlas_anim-line2d_20">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="298.649136" y="149.246995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_27">
+      <g transform="translate(296.898386 158.546862) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-xtick_11">
+     <g id="tut_atlas_anim-line2d_21">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="353.675326" y="149.246995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_28">
+      <g transform="translate(350.211076 158.546862) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-31" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-xtick_12">
+     <g id="tut_atlas_anim-line2d_22">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="408.701517" y="149.246995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_29">
+      <g transform="translate(405.237267 158.546862) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(46.499985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-text_30">
+     <g transform="translate(305.51735 166.874378) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-41" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-63" transform="translate(69.499985 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-63" transform="translate(112.299973 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(155.09996 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-70" transform="translate(199.799957 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-74" transform="translate(251.699951 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(283.299942 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-64" transform="translate(327.999939 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(378.59993 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-63" transform="translate(403.599915 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-68" transform="translate(446.399902 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(500.19989 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-72" transform="translate(545.899887 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-74" transform="translate(583.099884 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-73" transform="translate(614.699875 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_atlas_anim-matplotlib.axis_8">
+    <g id="tut_atlas_anim-ytick_8">
+     <g id="tut_atlas_anim-line2d_23">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="248.46525" y="147.177571" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_31">
+      <g transform="translate(232.29625 149.777504) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-ytick_9">
+     <g id="tut_atlas_anim-line2d_24">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="248.46525" y="136.580166" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_32">
+      <g transform="translate(232.29625 139.1801) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-ytick_10">
+     <g id="tut_atlas_anim-line2d_25">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="248.46525" y="125.982762" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_33">
+      <g transform="translate(232.29625 128.582695) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-text_34">
+     <g transform="translate(228.42375 150.87235) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-43" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(64.599991 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-6c" transform="translate(109.299988 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-6c" transform="translate(135.699982 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(162.099976 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(187.09996 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-72" transform="translate(232.799957 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(269.999954 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(314.699951 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_atlas_anim-line2d_26">
+    <path d="M 254.628183 145.861005  L 265.633421 140.903861  L 276.63866 137.86509  L 287.643898 135.523769  L 298.649136 132.99852  L 309.654374 131.676694  L 320.659612 129.11789  L 331.66485 128.237847  L 342.670088 128.016415  L 353.675326 127.975697  L 364.680564 127.919321  L 375.685802 127.049946  L 386.69104 127.090033  L 397.696279 127.090541  L 408.701517 127.061518  " clip-path="url(#tut_atlas_anim-p9dd4d7e8cc)" fill="none" stroke="#c7cdd4" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-line2d_27">
+    <path d="M 254.628183 145.861005  L 265.633421 140.903861  L 276.63866 137.86509  L 287.643898 135.523769  L 298.649136 132.99852  L 309.654374 131.676694  " clip-path="url(#tut_atlas_anim-p9dd4d7e8cc)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-line2d_28">
+    <g clip-path="url(#tut_atlas_anim-p9dd4d7e8cc)">
+     <use xlink:href="#tut_atlas_anim-mf40ef1938c" x="309.654374" y="131.676694" fill="#8e2a3f" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_atlas_anim-patch_21">
+    <path d="M 248.46525 149.246995  L 248.46525 123.663955  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-patch_22">
+    <path d="M 248.46525 149.246995  L 414.86445 149.246995  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="tut_atlas_anim-axes_5">
+   <g id="tut_atlas_anim-patch_23">
+    <path d="M 30.66525 267.545875  L 197.06445 267.545875  L 197.06445 207.307795  L 30.66525 207.307795  L 30.66525 267.545875  z " fill="none" />
+   </g>
+   <g id="tut_atlas_anim-matplotlib.axis_9">
+    <g id="tut_atlas_anim-xtick_13">
+     <g id="tut_atlas_anim-line2d_29">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="39.579493" y="267.545875" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_35">
+      <g transform="translate(35.295743 276.845742) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-31" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-xtick_14">
+     <g id="tut_atlas_anim-line2d_30">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="113.86485" y="267.545875" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_36">
+      <g transform="translate(109.5811 276.845742) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-xtick_15">
+     <g id="tut_atlas_anim-line2d_31">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="188.150207" y="267.545875" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_37">
+      <g transform="translate(183.866457 276.845742) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-32" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-text_38">
+     <g transform="translate(90.02485 285.189508) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-57" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(95.099991 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-76" transform="translate(140.799988 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(190.499985 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-6c" transform="translate(235.199982 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(261.599976 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-6e" transform="translate(306.299973 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-67" transform="translate(360.499969 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-74" transform="translate(410.499954 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-68" transform="translate(442.099945 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(495.899933 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(520.899918 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineOI-3bb" transform="translate(545.899902 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_atlas_anim-matplotlib.axis_10">
+    <g id="tut_atlas_anim-ytick_11">
+     <g id="tut_atlas_anim-line2d_32">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="30.66525" y="240.886178" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_39">
+      <g transform="translate(17.99775 243.486112) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-32" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-ytick_12">
+     <g id="tut_atlas_anim-line2d_33">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="30.66525" y="212.121429" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_40">
+      <g transform="translate(17.99775 214.721363) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-text_41">
+     <g transform="translate(14.07775 250.626835) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-70" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(100.399979 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(145.099976 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-64" transform="translate(189.799973 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(240.399963 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(265.399948 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineOI-63" transform="translate(290.399933 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_atlas_anim-patch_24">
+    <path d="M 134.013905 247.036536  L 115.072974 240.252428  L 77.318458 237.342439  L 77.009439 237.999545  L 103.283055 244.667907  z " clip-path="url(#tut_atlas_anim-p3d46ec5a4c)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_25">
+    <path d="M 102.95354 234.286404  L 76.146443 230.883837  L 74.746421 235.070347  L 79.236529 236.22278  L 114.296209 240.672159  L 115.221664 237.895803  z " clip-path="url(#tut_atlas_anim-p3d46ec5a4c)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_26">
+    <path d="M 153.272569 250.514888  L 170.344113 252.652645  L 170.301538 251.217139  L 114.197845 238.432284  L 114.403671 240.682823  L 134.649506 246.611288  z " clip-path="url(#tut_atlas_anim-p3d46ec5a4c)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_27">
+    <path d="M 153.726657 250.005187  L 134.528562 246.717479  L 100.48454 245.209779  L 131.352108 252.005583  L 153.534524 252.828214  z " clip-path="url(#tut_atlas_anim-p3d46ec5a4c)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_28">
+    <path d="M 99.977139 234.981119  L 61.67396 221.853762  L 60.772102 223.261493  L 77.304225 230.316335  z " clip-path="url(#tut_atlas_anim-p3d46ec5a4c)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_29">
+    <path d="M 39.579493 219.073424  L 39.579493 223.256826  L 72.360749 236.050748  L 76.035715 230.86768  L 61.835516 222.796254  z " clip-path="url(#tut_atlas_anim-p3d46ec5a4c)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_30">
+    <path d="M 129.912002 252.228577  L 160.902401 258.168736  L 174.301507 257.856524  L 153.829761 252.624124  z " clip-path="url(#tut_atlas_anim-p3d46ec5a4c)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_31">
+    <path d="M 153.153794 250.632854  L 153.607483 252.796059  L 174.538686 257.687218  L 188.150207 259.544136  L 188.150207 254.01592  L 171.983194 251.606163  z " clip-path="url(#tut_atlas_anim-p3d46ec5a4c)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_32">
+    <path d="M 60.51068 223.293661  L 62.239189 221.599347  L 39.579493 211.462146  L 39.579493 217.846494  z " clip-path="url(#tut_atlas_anim-p3d46ec5a4c)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_33">
+    <path d="M 188.150207 262.82364  L 188.150207 259.238751  L 174.4472 257.794571  L 160.416142 258.209138  z " clip-path="url(#tut_atlas_anim-p3d46ec5a4c)" fill="#8e2a3f" opacity="0.28" stroke="#8e2a3f" stroke-width="1.15" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_34">
+    <path d="M 30.66525 267.545875  L 30.66525 207.307795  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-patch_35">
+    <path d="M 30.66525 267.545875  L 197.06445 267.545875  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-text_42">
+    <g transform="translate(30.66525 192.412734) scale(0.085 -0.085)" fill="#1c1c1c">
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-43" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-72" transform="translate(64.599991 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(101.799988 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-70" transform="translate(147.499985 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-70" transform="translate(199.399979 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(251.299973 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-72" transform="translate(295.999969 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(333.199966 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-77" transform="translate(358.199951 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(432.899933 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-76" transform="translate(478.59993 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(528.299927 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(572.999924 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(597.999908 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-74" transform="translate(643.699905 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-6c" transform="translate(675.299896 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(701.69989 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-73" transform="translate(747.399887 0)" />
+    </g>
+   </g>
+   <g id="tut_atlas_anim-text_43">
+    <g id="tut_atlas_anim-patch_36">
+     <path d="M 177.13845 196.321859  L 197.06445 196.321859  Q 199.17045 196.321859 199.17045 194.215859  L 199.17045 186.666406  Q 199.17045 184.560406 197.06445 184.560406  L 177.13845 184.560406  Q 175.03245 184.560406 175.03245 186.666406  L 175.03245 194.215859  Q 175.03245 196.321859 177.13845 196.321859  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(177.13845 192.319953) scale(0.081 -0.081)" fill="#17365d">
+     <use xlink:href="#tut_atlas_anim-LinLibertineOI-4e" transform="translate(0 0.296875)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-3d" transform="translate(82.259988 0.296875)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-31" transform="translate(152.919971 0.296875)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(199.419955 0.296875)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_atlas_anim-axes_6">
+   <g id="tut_atlas_anim-patch_37">
+    <path d="M 30.66525 330.686995  L 197.06445 330.686995  L 197.06445 305.103955  L 30.66525 305.103955  L 30.66525 330.686995  z " fill="none" />
+   </g>
+   <g id="tut_atlas_anim-matplotlib.axis_11">
+    <g id="tut_atlas_anim-xtick_16">
+     <g id="tut_atlas_anim-line2d_34">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="80.849136" y="330.686995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_44">
+      <g transform="translate(79.098386 339.986862) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-xtick_17">
+     <g id="tut_atlas_anim-line2d_35">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="135.875326" y="330.686995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_45">
+      <g transform="translate(132.411076 339.986862) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-31" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-xtick_18">
+     <g id="tut_atlas_anim-line2d_36">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="190.901517" y="330.686995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_46">
+      <g transform="translate(187.437267 339.986862) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(46.499985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-text_47">
+     <g transform="translate(87.71735 348.314378) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-41" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-63" transform="translate(69.499985 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-63" transform="translate(112.299973 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(155.09996 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-70" transform="translate(199.799957 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-74" transform="translate(251.699951 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(283.299942 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-64" transform="translate(327.999939 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(378.59993 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-63" transform="translate(403.599915 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-68" transform="translate(446.399902 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(500.19989 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-72" transform="translate(545.899887 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-74" transform="translate(583.099884 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-73" transform="translate(614.699875 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_atlas_anim-matplotlib.axis_12">
+    <g id="tut_atlas_anim-ytick_13">
+     <g id="tut_atlas_anim-line2d_37">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="30.66525" y="328.617571" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_48">
+      <g transform="translate(14.49625 331.217504) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-ytick_14">
+     <g id="tut_atlas_anim-line2d_38">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="30.66525" y="318.020166" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_49">
+      <g transform="translate(14.49625 320.6201) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-ytick_15">
+     <g id="tut_atlas_anim-line2d_39">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="30.66525" y="307.422762" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_50">
+      <g transform="translate(14.49625 310.022695) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-text_51">
+     <g transform="translate(10.62375 332.31235) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-43" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(64.599991 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-6c" transform="translate(109.299988 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-6c" transform="translate(135.699982 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(162.099976 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(187.09996 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-72" transform="translate(232.799957 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(269.999954 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(314.699951 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_atlas_anim-line2d_40">
+    <path d="M 36.828183 327.301005  L 47.833421 322.343861  L 58.83866 319.30509  L 69.843898 316.963769  L 80.849136 314.43852  L 91.854374 313.116694  L 102.859612 310.55789  L 113.86485 309.677847  L 124.870088 309.456415  L 135.875326 309.415697  L 146.880564 309.359321  L 157.885802 308.489946  L 168.89104 308.530033  L 179.896279 308.530541  L 190.901517 308.501518  " clip-path="url(#tut_atlas_anim-p8b777aaba2)" fill="none" stroke="#c7cdd4" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-line2d_41">
+    <path d="M 36.828183 327.301005  L 47.833421 322.343861  L 58.83866 319.30509  L 69.843898 316.963769  L 80.849136 314.43852  L 91.854374 313.116694  L 102.859612 310.55789  L 113.86485 309.677847  L 124.870088 309.456415  L 135.875326 309.415697  " clip-path="url(#tut_atlas_anim-p8b777aaba2)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-line2d_42">
+    <g clip-path="url(#tut_atlas_anim-p8b777aaba2)">
+     <use xlink:href="#tut_atlas_anim-mf40ef1938c" x="135.875326" y="309.415697" fill="#8e2a3f" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_atlas_anim-patch_38">
+    <path d="M 30.66525 330.686995  L 30.66525 305.103955  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-patch_39">
+    <path d="M 30.66525 330.686995  L 197.06445 330.686995  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="tut_atlas_anim-axes_7">
+   <g id="tut_atlas_anim-patch_40">
+    <path d="M 248.46525 267.545875  L 414.86445 267.545875  L 414.86445 207.307795  L 248.46525 207.307795  L 248.46525 267.545875  z " fill="none" />
+   </g>
+   <g id="tut_atlas_anim-matplotlib.axis_13">
+    <g id="tut_atlas_anim-xtick_19">
+     <g id="tut_atlas_anim-line2d_43">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="257.379493" y="267.545875" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_52">
+      <g transform="translate(253.095743 276.845742) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-31" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-xtick_20">
+     <g id="tut_atlas_anim-line2d_44">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="331.66485" y="267.545875" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_53">
+      <g transform="translate(327.3811 276.845742) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-xtick_21">
+     <g id="tut_atlas_anim-line2d_45">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="405.950207" y="267.545875" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_54">
+      <g transform="translate(401.666457 276.845742) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-32" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-text_55">
+     <g transform="translate(307.82485 285.189508) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-57" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(95.099991 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-76" transform="translate(140.799988 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(190.499985 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-6c" transform="translate(235.199982 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(261.599976 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-6e" transform="translate(306.299973 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-67" transform="translate(360.499969 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-74" transform="translate(410.499954 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-68" transform="translate(442.099945 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(495.899933 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(520.899918 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineOI-3bb" transform="translate(545.899902 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_atlas_anim-matplotlib.axis_14">
+    <g id="tut_atlas_anim-ytick_16">
+     <g id="tut_atlas_anim-line2d_46">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="248.46525" y="240.886178" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_56">
+      <g transform="translate(235.79775 243.486112) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-32" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-ytick_17">
+     <g id="tut_atlas_anim-line2d_47">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="248.46525" y="212.121429" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_57">
+      <g transform="translate(235.79775 214.721363) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-text_58">
+     <g transform="translate(231.87775 250.626835) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-70" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(100.399979 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(145.099976 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-64" transform="translate(189.799973 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(240.399963 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(265.399948 0.203125)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineOI-63" transform="translate(290.399933 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_atlas_anim-patch_41">
+    <path d="M 332.872974 240.252428  L 313.989871 238.796983  L 327.236591 245.142201  L 351.813905 247.036536  z " clip-path="url(#tut_atlas_anim-pfd5c6a23ef)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_42">
+    <path d="M 297.483044 233.766064  L 314.605856 238.452481  L 332.096209 240.672159  L 332.19134 240.386767  L 315.301715 233.594415  L 293.946443 230.883837  L 293.523771 232.147759  z " clip-path="url(#tut_atlas_anim-pfd5c6a23ef)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_43">
+    <path d="M 359.687403 244.742153  L 356.336893 243.978642  L 332.184554 240.473797  L 332.203671 240.682823  L 352.449506 246.611288  L 371.072569 250.514888  L 374.455126 250.938463  z " clip-path="url(#tut_atlas_anim-pfd5c6a23ef)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_44">
+    <path d="M 352.328562 246.717479  L 326.627295 245.579253  L 324.628068 246.60637  L 349.152108 252.005583  L 371.334524 252.828214  L 371.526657 250.005187  z " clip-path="url(#tut_atlas_anim-pfd5c6a23ef)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_45">
+    <path d="M 313.717367 233.589744  L 279.47396 221.853762  L 278.572102 223.261493  L 295.104225 230.316335  L 313.99723 234.203431  z " clip-path="url(#tut_atlas_anim-pfd5c6a23ef)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_46">
+    <path d="M 259.559978 224.107829  L 292.643819 232.548697  L 293.835715 230.86768  L 279.635516 222.796254  L 257.379493 219.073424  L 257.379493 223.256826  z " clip-path="url(#tut_atlas_anim-pfd5c6a23ef)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_47">
+    <path d="M 347.712002 252.228577  L 378.702401 258.168736  L 392.101507 257.856524  L 371.629761 252.624124  z " clip-path="url(#tut_atlas_anim-pfd5c6a23ef)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_48">
+    <path d="M 392.338686 257.687218  L 405.950207 259.544136  L 405.950207 256.289223  L 376.767267 251.079524  L 374.705852 250.826801  L 370.953794 250.632854  L 371.407483 252.796059  z " clip-path="url(#tut_atlas_anim-pfd5c6a23ef)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_49">
+    <path d="M 278.31068 223.293661  L 280.039189 221.599347  L 257.379493 211.462146  L 257.379493 217.846494  z " clip-path="url(#tut_atlas_anim-pfd5c6a23ef)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_50">
+    <path d="M 405.950207 262.82364  L 405.950207 259.238751  L 392.2472 257.794571  L 378.216142 258.209138  z " clip-path="url(#tut_atlas_anim-pfd5c6a23ef)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_51">
+    <path d="M 290.925118 236.99569  L 296.455635 238.688497  L 324.3142 246.903417  L 326.255073 245.781728  L 314.587347 238.419051  L 296.797186 234.178196  z " clip-path="url(#tut_atlas_anim-pfd5c6a23ef)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_52">
+    <path d="M 400.372197 253.43717  L 358.708064 245.23716  L 375.525768 250.140618  L 377.423691 250.479041  z " clip-path="url(#tut_atlas_anim-pfd5c6a23ef)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_53">
+    <path d="M 313.355079 233.781462  L 314.105343 234.247345  L 333.138638 239.869016  L 354.99832 244.518351  z " clip-path="url(#tut_atlas_anim-pfd5c6a23ef)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_54">
+    <path d="M 405.950207 253.877023  L 401.529686 253.116692  L 376.755744 251.038351  L 405.950207 256.268173  z " clip-path="url(#tut_atlas_anim-pfd5c6a23ef)" fill="#17365d" opacity="0.15" stroke="#17365d" stroke-width="0.72" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_55">
+    <path d="M 290.754704 237.090521  L 297.247697 233.777646  L 293.888127 231.865687  L 257.593403 225.090071  z " clip-path="url(#tut_atlas_anim-pfd5c6a23ef)" fill="#8e2a3f" opacity="0.28" stroke="#8e2a3f" stroke-width="1.15" stroke-linejoin="miter" />
+   </g>
+   <g id="tut_atlas_anim-patch_56">
+    <path d="M 248.46525 267.545875  L 248.46525 207.307795  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-patch_57">
+    <path d="M 248.46525 267.545875  L 414.86445 267.545875  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-text_59">
+    <g transform="translate(248.46525 192.412734) scale(0.085 -0.085)" fill="#1c1c1c">
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-43" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-72" transform="translate(64.599991 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(101.799988 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-70" transform="translate(147.499985 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-70" transform="translate(199.399979 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(251.299973 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-72" transform="translate(295.999969 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(333.199966 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-77" transform="translate(358.199951 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(432.899933 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-76" transform="translate(478.59993 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(528.299927 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(572.999924 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(597.999908 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-74" transform="translate(643.699905 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-6c" transform="translate(675.299896 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(701.69989 0)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-73" transform="translate(747.399887 0)" />
+    </g>
+   </g>
+   <g id="tut_atlas_anim-text_60">
+    <g id="tut_atlas_anim-patch_58">
+     <path d="M 394.93845 196.321859  L 414.86445 196.321859  Q 416.97045 196.321859 416.97045 194.215859  L 416.97045 186.666406  Q 416.97045 184.560406 414.86445 184.560406  L 394.93845 184.560406  Q 392.83245 184.560406 392.83245 186.666406  L 392.83245 194.215859  Q 392.83245 196.321859 394.93845 196.321859  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(394.93845 192.319953) scale(0.081 -0.081)" fill="#17365d">
+     <use xlink:href="#tut_atlas_anim-LinLibertineOI-4e" transform="translate(0 0.296875)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-3d" transform="translate(82.259988 0.296875)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-31" transform="translate(152.919971 0.296875)" />
+     <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(199.419955 0.296875)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_atlas_anim-axes_8">
+   <g id="tut_atlas_anim-patch_59">
+    <path d="M 248.46525 330.686995  L 414.86445 330.686995  L 414.86445 305.103955  L 248.46525 305.103955  L 248.46525 330.686995  z " fill="none" />
+   </g>
+   <g id="tut_atlas_anim-matplotlib.axis_15">
+    <g id="tut_atlas_anim-xtick_22">
+     <g id="tut_atlas_anim-line2d_48">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="298.649136" y="330.686995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_61">
+      <g transform="translate(296.898386 339.986862) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-xtick_23">
+     <g id="tut_atlas_anim-line2d_49">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="353.675326" y="330.686995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_62">
+      <g transform="translate(350.211076 339.986862) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-31" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-xtick_24">
+     <g id="tut_atlas_anim-line2d_50">
+      <g>
+       <use xlink:href="#tut_atlas_anim-m5185a8a1b5" x="408.701517" y="330.686995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_63">
+      <g transform="translate(405.237267 339.986862) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(46.499985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-text_64">
+     <g transform="translate(305.51735 348.314378) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-41" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-63" transform="translate(69.499985 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-63" transform="translate(112.299973 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(155.09996 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-70" transform="translate(199.799957 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-74" transform="translate(251.699951 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(283.299942 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-64" transform="translate(327.999939 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(378.59993 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-63" transform="translate(403.599915 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-68" transform="translate(446.399902 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(500.19989 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-72" transform="translate(545.899887 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-74" transform="translate(583.099884 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-73" transform="translate(614.699875 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_atlas_anim-matplotlib.axis_16">
+    <g id="tut_atlas_anim-ytick_18">
+     <g id="tut_atlas_anim-line2d_51">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="248.46525" y="328.617571" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_65">
+      <g transform="translate(232.29625 331.217504) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-ytick_19">
+     <g id="tut_atlas_anim-line2d_52">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="248.46525" y="318.020166" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_66">
+      <g transform="translate(232.29625 320.6201) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-ytick_20">
+     <g id="tut_atlas_anim-line2d_53">
+      <g>
+       <use xlink:href="#tut_atlas_anim-mc13e910999" x="248.46525" y="307.422762" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_atlas_anim-text_67">
+      <g transform="translate(232.29625 310.022695) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#tut_atlas_anim-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_atlas_anim-text_68">
+     <g transform="translate(228.42375 332.31235) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-43" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(64.599991 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-6c" transform="translate(109.299988 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-6c" transform="translate(135.699982 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-20" transform="translate(162.099976 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(187.09996 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-72" transform="translate(232.799957 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-65" transform="translate(269.999954 0)" />
+      <use xlink:href="#tut_atlas_anim-LinLibertineO-61" transform="translate(314.699951 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_atlas_anim-line2d_54">
+    <path d="M 254.628183 327.301005  L 265.633421 322.343861  L 276.63866 319.30509  L 287.643898 316.963769  L 298.649136 314.43852  L 309.654374 313.116694  L 320.659612 310.55789  L 331.66485 309.677847  L 342.670088 309.456415  L 353.675326 309.415697  L 364.680564 309.359321  L 375.685802 308.489946  L 386.69104 308.530033  L 397.696279 308.530541  L 408.701517 308.501518  " clip-path="url(#tut_atlas_anim-p8a42d768aa)" fill="none" stroke="#c7cdd4" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-line2d_55">
+    <path d="M 254.628183 327.301005  L 265.633421 322.343861  L 276.63866 319.30509  L 287.643898 316.963769  L 298.649136 314.43852  L 309.654374 313.116694  L 320.659612 310.55789  L 331.66485 309.677847  L 342.670088 309.456415  L 353.675326 309.415697  L 364.680564 309.359321  L 375.685802 308.489946  L 386.69104 308.530033  L 397.696279 308.530541  L 408.701517 308.501518  " clip-path="url(#tut_atlas_anim-p8a42d768aa)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-line2d_56">
+    <g clip-path="url(#tut_atlas_anim-p8a42d768aa)">
+     <use xlink:href="#tut_atlas_anim-mf40ef1938c" x="408.701517" y="308.501518" fill="#8e2a3f" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_atlas_anim-patch_60">
+    <path d="M 248.46525 330.686995  L 248.46525 305.103955  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_atlas_anim-patch_61">
+    <path d="M 248.46525 330.686995  L 414.86445 330.686995  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="tut_atlas_anim-p579c7ef004">
+   <rect x="30.66525" y="25.867795" width="166.3992" height="60.23808" />
+  </clipPath>
+  <clipPath id="tut_atlas_anim-p8ecbbf3dc3">
+   <rect x="30.66525" y="123.663955" width="166.3992" height="25.58304" />
+  </clipPath>
+  <clipPath id="tut_atlas_anim-p8defe7a3ee">
+   <rect x="248.46525" y="25.867795" width="166.3992" height="60.23808" />
+  </clipPath>
+  <clipPath id="tut_atlas_anim-p9dd4d7e8cc">
+   <rect x="248.46525" y="123.663955" width="166.3992" height="25.58304" />
+  </clipPath>
+  <clipPath id="tut_atlas_anim-p3d46ec5a4c">
+   <rect x="30.66525" y="207.307795" width="166.3992" height="60.23808" />
+  </clipPath>
+  <clipPath id="tut_atlas_anim-p8b777aaba2">
+   <rect x="30.66525" y="305.103955" width="166.3992" height="25.58304" />
+  </clipPath>
+  <clipPath id="tut_atlas_anim-pfd5c6a23ef">
+   <rect x="248.46525" y="207.307795" width="166.3992" height="60.23808" />
+  </clipPath>
+  <clipPath id="tut_atlas_anim-p8a42d768aa">
+   <rect x="248.46525" y="305.103955" width="166.3992" height="25.58304" />
+  </clipPath>
+ </defs>
+</svg>

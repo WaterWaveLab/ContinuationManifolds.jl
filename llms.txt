@@ -1,0 +1,27 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+
+# ContinuationManifolds.jl
+
+> Pure-Julia Layer 3 library for computational differential geometry of continuation manifolds (`WaterWaveBase`, `WaveContinuation`, `WaveOrbits`, `AbstractFFTs`, `FFTW`, `LinearAlgebra`): two- and `k`-dimensional implicit solution-manifold atlases (`Atlas2D`, `AtlasKD`) with corrected orthogonal Procrustes frame transport, power-diagram half-space clipping, frontier queues, domain boxes, level-set and fold-curve extraction, and primal or dual simplicial meshing; global two-dimensional invariant manifolds of equilibria and orientable or Möbius periodic orbits via Lyapunov launch ellipses, orbit-segment continuation, Krauskopf–Osinga geodesic level sets, Poincaré sections, and grazing-tangency detection; high-order Taylor and Fourier–Taylor local manifold parameterizations via double-cover Floquet normal forms, rigorous contraction verification, and chart-coupled transverse connecting orbits; quasi-periodic invariant tori by odd-grid multi-segment Fourier collocation and direct spectral invariance equations with Neimark–Sacker startup, bordered Arnol'd resonance tongue fold continuation, normal-bundle transfer spectra, QR Lyapunov exponents, and iterative reducibility diagnostics; and certified `ManifoldMesh` topology extraction with `WaterWaveBase`-compliant pure-Julia `PLY`, `OBJ`, and `VTU` v2.2 writers and readers across `Float32`, `Float64`, `Double64`, and `BigFloat`.
+
+Use Julia 1.10 or later with `ContinuationManifolds` in the active environment. All routines preserve the caller's units and floating-point precision.
+
+```julia
+using ContinuationManifolds
+prob = sphere_manifold_problem(2)
+atlas = continue_manifold(prob, [0.0, 0.0, 1.0], Atlas2D(; radius = 0.45, max_charts = 180))
+mesh = atlas_mesh(atlas)
+diag = mesh_diagnostics(mesh)
+@assert atlas.stop_reason == :exhausted && diag.euler_characteristic == 2 && diag.is_closed
+```
+
+Key conventions: every chart engine preserves generic precision (`Float32`, `Float64`, `Double64`, `BigFloat`) and accumulates metric inner products in `WaterWaveBase.accumulator_precision(T)`. Use `Atlas2D` and `AtlasKD` for implicit `k`-manifolds (`k ⩾ 2`), `extract_levelset` and `extract_fold_curves` for parameter slices and fold curves, `continue_orbit_manifold` and `grow_geodesic_manifold` for global two-dimensional invariant manifolds (with `equilibrium_launch_curve(; mode = :lyapunov)` for nonnormal saddles and `cycle_launch_curve` for orientable or Möbius periodic orbits), `parameterize_equilibrium_manifold` and `parameterize_periodic_manifold` with `floquet_normal_form`, `verify_chart_contraction`, and `solve_manifold_connection` for local charts and chart-coupled connecting orbits, `TorusCollocationProblem` (`solve_torus_collocation`, `continue_torus_collocation`, `neimark_sacker_torus_seed`) and `MapTorusProblem` / `FlowTorusProblem` (`solve_map_torus`, `solve_flow_torus`, `torus_spectral_diagnostics`) for quasi-periodic tori, `ArnoldTongueProblem` (`locate_resonance_fold`, `continue_arnold_tongue`) for resonance tongues, `torus_stability`, `torus_lyapunov_exponents`, and `reduce_torus_bundle` for normal-bundle stability and reducibility, and `torus_mesh`, `mesh_diagnostics`, `write_ply`, `write_obj`, and `write_vtu` for certified surface interchange.
+
+## Documentation
+
+- [Getting started](https://raw.githubusercontent.com/WaterWaveLab/ContinuationManifolds.jl/main/README.md): Install the library and run the first two-parameter wave-sheet example.
+- [Conventions and tests](https://raw.githubusercontent.com/WaterWaveLab/ContinuationManifolds.jl/main/AGENTS.md): Engine selection, field contracts, precision rules, and verification commands.
+- [Agent guide](https://raw.githubusercontent.com/WaterWaveLab/ContinuationManifolds.jl/main/docs/agent/SKILL.md): Concise recipes across all four geometric engines and mesh interchange.
+- [Validation targets](https://raw.githubusercontent.com/WaterWaveLab/ContinuationManifolds.jl/main/VALIDATION.md): Reproducible numerical benchmarks, exact proofs, and primary-literature checks.
+- [Online manual and pages](https://waterwavelab.org/docs/ContinuationManifolds/): Searchable pages, five progressive five-act illustrated and animated tutorials, eight-formulation model catalogue, plain-text twins, and Typst PDF manual (when working in a local checkout with built documentation, see `docs/build/llms.txt` and `docs/build/*.md`).
+- [Module](https://raw.githubusercontent.com/WaterWaveLab/ContinuationManifolds.jl/main/src/ContinuationManifolds.jl): Public exports and module help.

@@ -1,0 +1,179 @@
+[
+  {
+    "key": "atlas-2d",
+    "name": "Two-dimensional solution-manifold atlas and fold sheets",
+    "equation": "\\begin{aligned} \\Phi(u) &= 0, \\quad Q_i^T W Q_i = I_2, \\quad Q_i^T W (X_i(s) - u_i) = s \\\\ a_{ij}^T s &\\leqslant b_{ij} = \\frac{1}{2}(d_{ij}^2 + R_i^2 - R_j^2), \\quad a_{ij} = s_{ij} = Q_i^T W (u_j - u_i), \\quad d_{ij} = \\lVert s_{ij} \\rVert \\\\ f_0(u) &= \\mathrm{det}(Dp(u)\\,Q(u)) = 0 \\end{aligned}",
+    "symbols": [
+      ["u", "Augmented state-parameter vector in ``\\mathbb{R}^n``", "1"],
+      ["Φ", "Smooth residual map from ``\\mathbb{R}^n`` to ``\\mathbb{R}^{n-2}``", "1"],
+      ["W", "Positive-definite diagonal continuation metric", "1"],
+      ["Q_i", "Orthonormal two-column tangent frame at chart centre ``u_i``", "1"],
+      ["X_i", "Orthogonal chart lift from tangent coordinates ``s \\in \\mathbb{R}^2``", "1"],
+      ["R_i", "Working chart radius in the scaled metric", "1"],
+      ["p", "Pair of selected physical controls or observables", "1"],
+      ["f_0", "Signed projection determinant locating critical points, folds, and cusps", "1"]
+    ],
+    "describes": "Each chart parameterizes a smooth two-dimensional sheet around its centre by lifting local tangent coordinates along the metric-orthogonal complement, then trims its enclosing polygon against neighbouring power-diagram bisectors with normal ``a_{ij} = s_{ij}`` and physical domain walls. Tracking the coherently oriented projection determinant ``f_0`` alongside kernel first and second derivatives separates regular folds and cusps without merging distinct overlapping sheets.",
+    "assumes": "The residual map is twice continuously differentiable with full row rank ``n-2`` on the regular sheet, and three derivatives exist on a regular critical locus where fold and cusp nondegeneracy are tested. Adjacent charts must satisfy bilateral overlap and full-state lift agreement so separate nearby sheets never merge.",
+    "suits": "Use two-dimensional atlases to trace multi-parameter water-wave surfaces such as deep-water pure-capillary Crapper waves and resonant gravity–capillary Kawahara Wilton ripples through folds and domain corners. Always seed with an enclosing polygon rather than an inscribed one so exposed frontier vertices exist.",
+    "conserves": "Every lifted chart centre satisfies ``\\Phi(u_i) = 0`` to Newton tolerance and preserves ``Q_i^T W Q_i = I_2`` across Procrustes transport. Active monitors record physical quantities at lifted chart points rather than enforcing exact conservation on flat interpolating triangles.",
+    "solutions": "On the unit two-sphere ``\\lVert u \\rVert^2 = 1`` with Euclidean metric ``W = I`` and ``\\lVert s \\rVert < 1``, the near lift is exact, ``X_i(s) = \\sqrt{1-\\lVert s \\rVert^2}\\,u_i + Q_i s``, with area ``4\\pi`` and Euler characteristic two. On the Whitney folded cubic ``w^3 + p_1 w + p_2 = 0``, the fold locus projects to ``(-3w^2, 2w^3)`` with a cusp at the origin.",
+    "source": "The two-dimensional polygonal atlas and monitor domain handling follow [Dankowicz2013](@cite), Chapters 11, 13, and 14, and Henderson in [Krauskopf2007](@cite), Chapter 3, with Sutherland–Hodgman clipping from [Sutherland1974](@cite), bordered elimination from [Govaerts2000](@cite), and capillary and resonant wave sheets from [Crapper1957](@cite), [Kawahara1972](@cite), and [Creedon2026](@cite).",
+    "use": "Build `sheet = crapper_sheet_problem()` with [`crapper_sheet_problem`](@ref) and call `continue_manifold(sheet.problem, sheet.x0, sheet.p0, Atlas2D(radius = 0.08))` using [`continue_manifold`](@ref) and [`Atlas2D`](@ref), then extract curves with [`extract_levelset`](@ref) or [`extract_fold_curves`](@ref).",
+    "covers": ["atlas-2d"]
+  },
+  {
+    "key": "atlas-kd",
+    "name": "Higher-dimensional spherical polytope atlases",
+    "equation": "\\begin{aligned} A_i s &\\leqslant b_i, \\quad \\lVert s \\rVert \\leqslant R_i, \\quad s \\in \\mathbb{R}^k \\\\ \\mathrm{rank}(A_e) &= k - 1 \\quad (\\mathrm{edge}\\, (p, q)), \\quad \\max_{v} \\lVert v \\rVert^2 > R_i^2 \\quad (\\mathrm{frontier}) \\end{aligned}",
+    "symbols": [
+      ["k", "Intrinsic dimension of the solution manifold (``k \\geqslant 2``)", "1"],
+      ["A_i", "Matrix of oriented half-space normals for chart ``i``", "1"],
+      ["b_i", "Vector of half-space offsets (``b > 0`` for neighbours, ``b \\geqslant 0`` for walls)", "1"],
+      ["R_i", "Working ball radius in the continuation metric", "1"],
+      ["A_e", "Submatrix of tight inequalities shared by distinct vertices ``p`` and ``q``", "1"],
+      ["v", "Extreme point of the enclosing convex polytope in ``\\mathbb{R}^k``", "1"]
+    ],
+    "describes": "Each chart maintains dual half-space and extreme-point descriptions of an enclosing convex polytope initialized as the cube ``[-L, L]^k`` with ``L > R``. Whenever a neighbour (with ``b > 0``) or domain wall (allowing ``b = 0`` through the centre) clips the polytope, rank-based edge adjacency on shared tight rows constructs every new extreme point even at nonsimple vertices, while exterior vertices satisfying ``\\lVert v \\rVert > R`` identify a live frontier.",
+    "assumes": "The manifold is locally regular of codimension ``m = n - k`` with full-dimensional bounded cells. The rank criterion is exact over the reals and uses a scaled numerical rank tolerance in floating-point arithmetic; explicit vertex budgets guard the ``2^k`` initial cube vertices in higher dimensions.",
+    "suits": "Use higher-dimensional polytope atlases when three or more physical controls vary together, such as amplitude, depth, and Bond number on wave families or three-dimensional solution manifolds embedded in four-dimensional space.",
+    "conserves": "Dual incidence sets preserve exact face provenance across sequential half-space cuts, and barycentric flag subdivision extracts conforming tetrahedral complexes in three dimensions whenever lifted faces share vertices without inversion.",
+    "solutions": "Cutting the cube ``[-1, 1]^3`` by ``x + y + z \\leqslant 1`` yields a seven-vertex, twelve-edge, seven-facet polytope of exact volume ``20/3``. Covering the three-sphere ``\\lVert u \\rVert^2 = 1`` in ``\\mathbb{R}^4`` produces a closed three-manifold of intrinsic volume ``2\\pi^2`` and Euler characteristic zero.",
+    "source": "The enclosing spherical polytope representation follows [HENDERSON2002](@cite) and Henderson in [Krauskopf2007](@cite), Chapter 3, pp. 79–115 (correcting the printed cube inequalities on p. 80 and power bisector on p. 91), with moving-frame comparisons in [Allgower2003](@cite), Chapter 15, and [Rheinboldt1998](@cite), Chapter 7.",
+    "use": "Build `sp = sphere_manifold_problem(3)` with [`sphere_manifold_problem`](@ref) and run `continue_manifold(sp.problem, sp.x0, sp.p0, AtlasKD(3; radius = 0.4))` using [`AtlasKD`](@ref), or test exact clipping directly with [`init_enclosing_cube`](@ref) and [`clip_polytope`](@ref).",
+    "covers": ["atlas-kd"]
+  },
+  {
+    "key": "orbit-manifold-geodesic",
+    "name": "Global two-dimensional invariant manifolds and geodesic level sets",
+    "equation": "\\begin{aligned} \\frac{du}{d\\tau} &= s H f(u(\\tau), p), \\quad u(0) = C(\\xi), \\quad 0 \\leqslant \\tau \\leqslant 1 \\\\ \\langle u(1) - r, t \\rangle &= 0, \\quad \\lVert u(1) - r \\rVert^2 = \\Delta^2, \\quad \\langle u(1) - r, n \\rangle > 0 \\\\ \\rho(r) &= \\mathrm{inf}_{\\gamma} \\int_0^1 \\lVert \\gamma'(v) \\rVert \\, dv \\end{aligned}",
+    "symbols": [
+      ["u", "Trajectory segment on the normalized unit interval ``\\tau \\in [0, 1]``", "1"],
+      ["s", "Direction sign (``+1`` unstable, ``-1`` stable)", "1"],
+      ["H", "Elapsed physical flight time along the orbit segment", "s"],
+      ["C", "Linearized launch curve or interpolated edge of the previous ring", "1"],
+      ["r", "Geometric parent vertex on the previous geodesic level set", "1"],
+      ["t", "Unit tangent vector along the previous ring at ``r``", "1"],
+      ["n", "Outward unit vector in the surface tangent plane orthogonal to ``t``", "1"],
+      ["Δ", "Chord step length estimating radial advance to the next ring", "1"]
+    ],
+    "describes": "Two-dimensional global stable and unstable manifolds of equilibria and periodic orbits are computed as families of boundary-value orbit segments without forward-shooting blowup. Continuing segments with fixed time, fixed arclength, or Poincaré section endpoints maps single ribbons, whereas marching orthogonal-plane chord steps ``\\Delta`` resolves intrinsic geodesic level sets ``\\rho(r)`` uniformly across strong spectral separation.",
+    "assumes": "The base equilibrium is hyperbolic with a two-dimensional selected invariant subspace, or the base periodic orbit is hyperbolic with a simple real transverse Floquet multiplier. Initial rings are linearized geometric seeds, and geodesic rings remain smooth and embedded up to the first cut locus or fold.",
+    "suits": "Use orbit-segment continuation and geodesic level sets to compute global two-dimensional separatrices, Lorenz manifolds, Poincaré section intersections, grazing tangencies, and orientable or Möbius periodic-orbit manifolds.",
+    "conserves": "Every advanced ring vertex sits on a collocation trajectory satisfying the differential equation at the collocation nodes to boundary-value tolerance. Ring-to-ring triangulation preserves Euler characteristic one on an equilibrium disk and zero on an orientable cylinder or twisted Möbius band.",
+    "solutions": "On the rotating paraboloid field ``(\\dot{x}, \\dot{y}, \\dot{z}) = (x - b y, b x + y, -z + 3(x^2 + y^2))``, the unstable manifold is exactly ``z = r^2`` with intrinsic geodesic radius ``\\rho(r) = r\\sqrt{1 + 4r^2}/2 + \\mathrm{asinh}(2r)/4`` independent of the angular swirl ``b``.",
+    "source": "Orbit-segment manifold continuation follows Krauskopf and Osinga in [Krauskopf2007](@cite), Chapter 4, and [KRAUSKOPF2005](@cite), geodesic level sets follow [Krauskopf2003](@cite) and [ENGLAND2007](@cite) (correcting the Lorenz forcing sign on p. 11 of its preprint), and Poincaré section continuation follows [England2005](@cite).",
+    "use": "Build `sys = rotating_paraboloid_system()` with [`rotating_paraboloid_system`](@ref), seed a ring with [`equilibrium_launch_curve`](@ref), and grow the surface via [`grow_geodesic_manifold`](@ref) with [`KrauskopfOsingaAlgorithm`](@ref).",
+    "covers": ["orbit-manifold-geodesic"]
+  },
+  {
+    "key": "equilibrium-parameterization",
+    "name": "Equilibrium Taylor manifold parameterization and contraction bounds",
+    "equation": "\\begin{aligned} D W(\\sigma)\\, h(\\sigma) &= f(W(\\sigma)), \\quad W(0) = x_0, \\quad DW(0) = V \\\\ (\\nu_{\\alpha} I - A)\\, w_{\\alpha} &= b_{\\alpha}, \\quad \\nu_{\\alpha} = \\sum_{j=1}^m \\alpha_j \\lambda_j, \\quad \\lvert \\alpha \\rvert \\geqslant 2 \\\\ Y + r\\, q(r) &< r \\end{aligned}",
+    "symbols": [
+      ["W", "Analytic manifold embedding from fibre coordinates ``\\sigma`` to state space", "1"],
+      ["h", "Conjugate reduced polynomial dynamics ``\\dot{\\sigma} = h(\\sigma)`` on the parameter disk", "1/s"],
+      ["A", "Jacobian ``Df(x_0, p)`` at the equilibrium ``x_0``", "1/s"],
+      ["λ_j", "Selected eigenvalues of ``A`` spanning the invariant subspace", "1/s"],
+      ["w_α", "Vector Taylor coefficient of multi-index ``\\alpha``", "1"],
+      ["b_α", "Order-``\\alpha`` nonlinear forcing assembled from lower-order coefficients", "1/s"],
+      ["Y", "Weighted defect bound ``\\lVert L^{-1} E(W_a) \\rVert_{\\rho}``", "1"],
+      ["r", "Certified uniform error radius under dimensionless Lipschitz bound ``q(r)``", "1"]
+    ],
+    "describes": "The parameterization method solves simultaneously for a high-order local embedding of the invariant manifold and its conjugate reduced dynamics. Exact multivariate Taylor-jet composition computes each homological forcing without manual polynomial recasting, adds bordered reduced terms at internal resonances and Jordan blocks, and pairs the truncated chart with a quantitative contraction check.",
+    "assumes": "The vector field is analytic on a neighbourhood of the equilibrium and selected eigenvalues lie strictly on one side of the imaginary axis. External nonresonance (or vanishing external resonant forcing) suffices for solvability, while exact certification requires branchless exact arithmetic together with verified inverse and derivative bounds.",
+    "suits": "Use equilibrium Taylor parameterizations to evaluate local stable and unstable manifolds to machine or arbitrary precision, verify rigorous error radii, and supply high-order boundary shells for global connecting orbits.",
+    "conserves": "Conjugacy preserves the exact flow relation ``\\phi_t(W(\\sigma)) = W(\\psi_t(\\sigma))`` on the invariant disk, and complex-conjugate indexing keeps real slices strictly real.",
+    "solutions": "For ``\\dot{x} = x``, ``\\dot{y} = 2y(1 - y) + 3(x^2 - (1 + x^2)y)``, the exact unstable manifold is ``y = x^2/(1 + x^2)``. Its degree-four truncation has exact error ``1/4352`` on ``\\lvert x \\rvert \\leqslant 1/4``, and the contraction check proves ``r = 1/3000`` from ``Y = 73/294912`` and ``q(r) = 10907/72000`` with ``Y + r q(r) - r = -488077/13824000000 < 0``.",
+    "source": "The parameterization method follows [Cabre2003](@cite) and [Cabre2005](@cite), with the homological recursion, resonance normal forms, and contraction bounds in [VandenBerg2016](@cite) (correcting the sign of ``\\nu_{\\alpha} I - A`` in Eqs. 17 and 29) and [Reinhardt2019](@cite).",
+    "use": "Build `sys = curved_graph_system()` with [`curved_graph_system`](@ref), compute a chart with [`parameterize_equilibrium_manifold`](@ref), and verify its error radius with [`verify_chart_contraction`](@ref).",
+    "covers": ["equilibrium-parameterization"]
+  },
+  {
+    "key": "periodic-floquet-chart",
+    "name": "Periodic-orbit Floquet normal forms, Fourier–Taylor charts, and connections",
+    "equation": "\\begin{aligned} \\omega \\frac{dQ}{d\\theta} &= A(\\theta) Q(\\theta) - Q(\\theta) R, \\quad \\exp(q P_0 R) = M^q \\\\ \\omega \\partial_{\\theta} P + D_{\\sigma} P\\,\\Lambda\\sigma &= f(P(\\theta, \\sigma)), \\quad ((i k \\omega + \\nu_{\\alpha}) I - R) \\hat{z}_{k,\\alpha} = [Q^{-1} b_{\\alpha}]_k \\\\ u(0) &= U(\\xi), \\quad u(1) = S(\\zeta), \\quad \\frac{du}{d\\tau} = H f(u(\\tau), p) \\end{aligned}",
+    "symbols": [
+      ["P_0", "Least physical period of the base periodic orbit ``\\gamma``", "s"],
+      ["q", "Covering multiplicity (``1`` orientable, ``2`` double cover for negative multipliers)", "1"],
+      ["ω", "Angular frequency ``2\\pi/(q P_0)`` on the covering circle", "rad/s"],
+      ["Q", "Periodic Floquet normal-form matrix reducing the variational flow", "1"],
+      ["R", "Constant real Floquet rate matrix satisfying ``\\exp(q P_0 R) = M^q``", "1/s"],
+      ["P", "Fourier–Taylor bundle parameterization ``\\sum a_{\\alpha}(\\theta) \\sigma^{\\alpha}``", "1"],
+      ["H", "Physical flight time of a chart-coupled connecting orbit", "s"]
+    ],
+    "describes": "Reducing the periodic variational equation to constant coefficients via its Floquet normal form decouples every Fourier–Taylor homological order into tiny independent linear blocks. Any negative real Floquet multiplier triggers a real two-turn double cover (`q = 2`) with explicit sign parity, and the resulting outgoing and incoming charts provide high-order boundary shells for cycle-to-cycle and equilibrium-to-cycle connecting orbits.",
+    "assumes": "The base periodic orbit is hyperbolic with a simple unit tangent multiplier and diagonalizable monodromy on the chosen cover, with hyperbolic transverse multipliers selected on one strict side. Resonant modes require zero projection onto the left kernel rather than strict absence of denominator zeros.",
+    "suits": "Use periodic Fourier–Taylor charts to parameterize high-order stable and unstable manifolds of limit cycles and periodic orbits (including twisted Möbius bundles) and to solve transverse heteroclinic and homoclinic connections via boundary-value collocation.",
+    "conserves": "Double-cover charts preserve the parity identity ``P(\\theta + \\pi, \\sigma) = P(\\theta, D\\sigma)``, and exact charts satisfy flow conjugacy ``\\phi_t(P(\\theta, \\sigma)) = P(\\theta + \\omega t, \\exp(t\\Lambda)\\sigma)``.",
+    "solutions": "In the exact cycle-to-cycle system with ``\\dot{\\theta} = 1/2``, ``\\dot{z} = z(1 - z)``, and ``\\dot{h} = (2z - 1)h + z(1 - z)\\sin\\theta``, two transverse connections at shells ``\\sigma = 1/3`` have exact flight time ``H = 2\\ln 3`` and explicit convergent series for both charts.",
+    "source": "The Floquet-normal-form Fourier–Taylor algorithm and chart-coupled connecting boundary-value formulation follow [Castelli2015a](@cite), Sections 2 and 4 (paired with our analytic counterexample to the necessity claim in Lemma 2.10 of its 27 May 2014 preprint), together with collocation theory from [Ascher1995b](@cite).",
+    "use": "Compute `nf = floquet_normal_form(f, po, p)` with [`floquet_normal_form`](@ref), build the chart with [`parameterize_periodic_manifold`](@ref), inspect [`invariance_defect`](@ref), and solve connections via [`solve_manifold_connection`](@ref).",
+    "covers": ["periodic-floquet-chart"]
+  },
+  {
+    "key": "torus-collocation",
+    "name": "Multi-segment Fourier–collocation quasi-periodic invariant tori",
+    "equation": "\\begin{aligned} \\frac{du_j}{d\\tau} &= T f(u_j(\\tau), p), \\quad u_j(1) = \\sum_{l=0}^{N-1} F_{jl}(\\rho)\\, u_l(0), \\quad N = 2M + 1 \\\\ F_{jl}(\\rho) &= \\frac{1}{N}(1 + 2\\sum_{k=1}^M \\cos(k(\\theta_j - \\theta_l + 2\\pi\\rho))) \\\\ P_i &= \\frac{1}{N}\\sum_{j=0}^{N-1} \\int_0^1 g_i(\\theta_j, \\tau)^T W (u_j(\\tau) - \\bar{u}_j(\\tau))\\,d\\tau = 0 \\end{aligned}",
+    "symbols": [
+      ["N", "Odd number of sampled invariant-circle angles ``N = 2M + 1``", "1"],
+      ["u_j", "Collocation trajectory segment starting at circle angle ``\\theta_j = 2\\pi j/N``", "1"],
+      ["T", "Return period across the invariant section", "s"],
+      ["ρ", "Unwrapped torus rotation number in turns per return", "1"],
+      ["F", "Exact discrete odd-grid Fourier translation matrix with entries ``F_{jl}(\\rho)``", "1"],
+      ["P_i", "Frozen integral phase condition removing angular drift", "1"]
+    ],
+    "describes": "An autonomous two-dimensional quasi-periodic invariant torus is represented as an odd bundle of coupled Gauss–Legendre trajectory segments whose terminal points map back onto the rotated starting circle through exact trigonometric interpolation; periodically forced flows substitute physical time ``t_0 + T\\tau`` and fix the forcing phase. Frozen integral phase constraints remove continuous shift invariance, and Neimark–Sacker eigenmodes seed the torus directly from a bifurcating periodic orbit.",
+    "assumes": "The angular grid count ``N`` must be odd so every represented Fourier mode has a conjugate partner and ``F(\\rho)`` remains strictly orthogonal. The torus must be smoothly immersed with irrational or non-locked rotation number; fixing ``\\rho`` removes one free continuation dimension.",
+    "suits": "Use multi-segment Fourier collocation to continue autonomous and periodically forced two-tori through strong nonlinear deformations, launch branches directly from Neimark–Sacker bifurcations, and lift two-parameter torus families into `Atlas2D`.",
+    "conserves": "On odd grids the discrete shift operator is exact on the represented trigonometric band and orthogonal, ``F(\\rho)^T = F(-\\rho)``. For an exact continuous strip the unsheared interpolant ``K(a, 2\\pi\\tau) = u(a - 2\\pi\\rho\\tau, \\tau)`` satisfies ``\\omega_1 K_a + \\omega_2 K_b = f(K, p)``, while finite collocation leaves a small between-node defect checked by refinement.",
+    "solutions": "For the coupled cubic Stuart–Landau system with coupling matrix entries ``C_{11} = C_{22} = 1`` and ``C_{12} = C_{21} = 1/4`` and frequencies ``(\\sqrt{2}-1, 1)``, the exact attracting unit torus has ``T = 2\\pi``, ``\\rho = \\sqrt{2}-1``, and normal return multipliers ``\\exp(-3\\pi)`` and ``\\exp(-5\\pi)``.",
+    "source": "The multi-segment Fourier–collocation torus formulation follows [Dankowicz2013](@cite), Section 9.2 (correcting the argument order in Eq. 9.30), [Schilder2005](@cite), [Schilder2007](@cite), and Krauskopf and Osinga in [Krauskopf2007](@cite), Section 4.3.3 (correcting the omitted harmonic index after Eq. 4.24).",
+    "use": "Build `sl = coupled_stuart_landau_torus()` with [`coupled_stuart_landau_torus`](@ref), solve with `solve_torus_collocation(sl.problem, sl.segments, sl.parameter; rotation = sl.rotation)` using [`solve_torus_collocation`](@ref), continue with [`continue_torus_collocation`](@ref), or seed from a cycle with [`neimark_sacker_torus_seed`](@ref).",
+    "covers": ["torus-collocation"]
+  },
+  {
+    "key": "torus-spectral-arnold",
+    "name": "Direct Fourier invariant tori and Arnol'd resonance tongues",
+    "equation": "\\begin{aligned} P(K(\\theta), p) &= K(\\theta + 2\\pi\\rho), \\quad \\omega_1 \\partial_a K + \\omega_2 \\partial_b K = f(K, p) \\\\ G(z, \\beta) &= P^q(z, \\beta) - z = 0, \\quad G_z(z, \\beta)\\,v = 0, \\quad c^T v = 1 \\\\ E_n^2 &= \\sum_{\\lvert k \\rvert_{\\infty} = n} \\lVert \\hat{K}_k \\rVert^2, \\quad \\log E_n \\approx c_0 - \\delta n \\end{aligned}",
+    "symbols": [
+      ["P", "Discrete map or stroboscopic return map", "1"],
+      ["K", "Fourier-represented invariant circle or two-torus embedding", "1"],
+      ["ω_1", "First angular frequency of a quasi-periodic flow torus", "rad/s"],
+      ["ω_2", "Second angular frequency of a quasi-periodic flow torus", "rad/s"],
+      ["β", "Two-component parameter vector spanning a resonance tongue", "1"],
+      ["v", "Null eigenvector of the resonant ``q``-cycle fold Jacobian", "1"],
+      ["δ", "Fitted exponential decay rate over two shells windows estimating analytic strip width", "1"]
+    ],
+    "describes": "Smooth quasi-periodic invariant circles of maps and bichromatic or crossing wave tori of flows satisfy direct spectral invariance equations solved globally by Newton iteration with optional winding lifts and action unfolding. When rotation locks at a rational ``p/q``, a bordered fold system (with lift shift ``p H`` subtracted on lifted maps) traces both saddle-node boundaries of the corresponding Arnol'd tongue across a two-parameter plane.",
+    "assumes": "Direct Fourier equations require sufficient smoothness and absence of low-order small-divisor resonances; fitting ``\\log E_n \\approx c_0 - \\delta n`` over two surviving mode windows together with Sobolev tails diagnoses approaching regularity loss. Tracing a ``p:q`` tongue requires primitive period ``q``, verified winding ``p/q``, and nondegenerate fold projections.",
+    "suits": "Use direct spectral torus solvers for high-precision KAM invariant circles (such as the golden-mean standard map), crossing deep-water gravity-wave envelopes, linear bichromatic standing gravity waves, and bordered continuation of Arnol'd resonance tongues.",
+    "conserves": "On Hamiltonian crossing-wave envelopes with nonzero radial actions and radial unfolding columns, integrating the squared-modulus balance forces every artificial unfolding multiplier to vanish identically on the exact quasi-periodic torus.",
+    "solutions": "For the perpendicular deep-water crossing-wave equations of [Gramstad2011a](@cite) at amplitude ratio ``1:2``, the exact irrational torus satisfies ``E = (4\\sqrt{2} - 5)/14`` and ``\\rho = (1 + 4E)/(4 + E)``. For the delayed logistic map of [Kuznetsov2023a](@cite), two interval-certified ``1:7`` folds occur at ``r \\approx 2.1763981144`` and ``r \\approx 2.2006609293``.",
+    "source": "Direct Fourier parameterization and small-divisor monitoring follow [Haro2006](@cite), [Haro2006a](@cite), and [Huguet2012](@cite); Arnol'd tongue continuation follows [Kuznetsov2023a](@cite), Section 7.3, [Schilder2007](@cite), and [Broer2011](@cite); and the water-wave tori come from [Gramstad2011a](@cite) and [Baldi2018](@cite).",
+    "use": "Solve map circles with [`solve_map_torus`](@ref) and [`standard_map`](@ref), wave tori with [`solve_flow_torus`](@ref) and [`crossing_mnls_torus`](@ref), and resonance tongues with [`locate_resonance_fold`](@ref) and [`continue_arnold_tongue`](@ref).",
+    "covers": ["torus-spectral-arnold"]
+  },
+  {
+    "key": "torus-stability-mesh",
+    "name": "Normal-bundle stability, reducibility, and surface-mesh interchange",
+    "equation": "\\begin{aligned} (M_N)_{jl} &= F_{jl}(-\\rho)\\,A(\\theta_l), \\quad 0 \\leqslant j, l \\leqslant N - 1 \\\\ A(\\theta)\\,B(\\theta) &= B(\\theta + 2\\pi\\rho)\\,\\Lambda, \\quad \\chi = V - E + F = 2 - 2g - b \\end{aligned}",
+    "symbols": [
+      ["A", "Normal-quotient variational return matrix of dimension ``d`` along the circle", "1"],
+      ["M_N", "Block ``N d \\times N d`` discrete transfer operator coupling transport and backward shift", "1"],
+      ["B", "Periodic reducing frame transforming the cocycle to constant ``\\Lambda``", "1"],
+      ["Λ", "Constant reduced normal multiplier matrix when reducible", "1"],
+      ["χ", "Euler characteristic of a connected orientable triangulated surface", "1"],
+      ["g", "Topological genus of a connected orientable surface component", "1"],
+      ["b", "Number of closed boundary loops of the surface mesh", "1"]
+    ],
+    "describes": "Normal stability of an invariant torus combines three complementary checks: eigenvalues of the backward-shifted block transfer matrix ``M_N``, QR Lyapunov exponents along rotated orbits, and iterative bundle reduction to constant normal multipliers. Independently, unsheared surface extraction produces oriented meshes checked for manifold vertex links, Euler characteristic, area, volume, and self-intersections before writing `WaterWaveBase`-compliant PLY, OBJ, and VTU files.",
+    "assumes": "Transfer eigenvalues require odd angular grids and filtering of high-mode artefacts; a circular spectrum alone does not imply reducibility. Writers enforce the interchange schema and local geometry, while closure, vertex-link manifoldness, and self-intersections are checked explicitly with `mesh_diagnostics`.",
+    "suits": "Use normal-bundle diagnostics to distinguish torus folds, doubling, secondary oscillations, and non-reducible cocycles, and use the mesh toolkit to check and export two-dimensional solution sheets, invariant manifolds, and invariant tori.",
+    "conserves": "On reducible bundles the Lyapunov exponents equal ``\\ln\\lvert\\mu_j\\rvert / T`` identically, and on an embedded circular ring torus with ``R > r > 0`` of grid ``n_a \\times n_b`` the connected orientable surface satisfies ``\\chi = 0`` with zero boundary edges and exact area ``4\\pi^2 R r`` in the refinement limit.",
+    "solutions": "On Jorba's planar rotation cocycle ``A(\\theta) = \\mathrm{Rot}(\\theta)`` over irrational ``\\rho``, every transfer eigenvalue lies on the unit circle and both Lyapunov exponents vanish, yet no continuous periodic reducing frame exists. On the circular torus with radii ``R = 2`` and ``r = 1/2``, area and volume converge at second order to ``4\\pi^2`` and ``\\pi^2``.",
+    "source": "Discrete transfer spectra and the non-reducible rotation cocycle follow [Jorba2001](@cite), Proposition 5.1; iterative bundle reduction follows [Haro2006a](@cite), Algorithm 3.9; and unstructured VTU and surface-mesh conventions follow [Schroeder2000](@cite) and `WaterWaveBase` interchange schemas.",
+    "use": "Assess normal dynamics with [`torus_stability`](@ref), [`torus_lyapunov_exponents`](@ref), and [`reduce_torus_bundle`](@ref), and export certified meshes with [`torus_mesh`](@ref), [`mesh_diagnostics`](@ref), [`write_ply`](@ref), [`write_obj`](@ref), and [`write_vtu`](@ref).",
+    "covers": ["torus-stability-mesh"]
+  }
+]
